@@ -1,0 +1,1001 @@
+order_id,customer_name,customer_city,wine_name,wine_type,brand,payment_method,quantity_sold,bottle_price,total_sales,production_date,purchase_date
+1,Mair Clemence,Shifang,Merlot,White,Robert Mondavi Winery,Card,49,20545,1006705,6/1/2019,4/22/2026
+2,Paxon Brakespear,Sukasetia,Shiraz,Dessert,Château Lafite Rothschild,Paypal,18,38468,692424,1/20/2020,2/13/2025
+3,Pavlov Paulillo,Mangaratiba,Sauvignon Blanc,White,Barefoot,Cash,45,32091,1444095,6/26/2019,3/10/2025
+4,Leroi Yarrall,Berlin,Riesling,White,Catena Zapata,GCash,5,41451,207255,11/11/2019,1/26/2026
+5,Gillan Kerin,Nanhe,Shiraz,White,Cloudy Bay,Paypal,43,19384,833512,6/28/2017,3/21/2026
+6,Griff Alyoshin,Danjiangkou,Sauvignon Blanc,White,Barefoot,GCash,31,15253,472843,8/26/2019,6/16/2025
+7,Abramo Bonafacino,Godziszów Pierwszy,Rosé,Red,Barefoot,Card,42,8852,371784,2/20/2017,4/16/2026
+8,Sollie Gadney,Koronadal,Riesling,Sparkling,Catena Zapata,Card,11,39186,431046,7/9/2017,11/5/2025
+9,Pris Iacavone,Santa Anita,Shiraz,Sparkling,Robert Mondavi Winery,Card,48,30216,1450368,3/5/2020,3/31/2026
+10,Gilly Van Eeden,Čajniče,Merlot,Red,Penfolds,GCash,8,42211,337688,2/22/2016,10/15/2025
+11,Conan Charleston,Neochóri,Shiraz,Sparkling,Antinori,Cash,17,28371,482307,12/26/2015,9/5/2025
+12,Corinne Flippini,Borok,Cabernet Sauvignon,Sparkling,Barefoot,GCash,15,10491,157365,5/6/2016,4/11/2026
+13,Melania Whimp,Iktābah,Cabernet Sauvignon,White,Veuve Clicquot,Paypal,29,25615,742835,5/31/2017,3/2/2026
+14,Thatcher Elsworth,Ruukki,Chardonnay,Dessert,Robert Mondavi Winery,GCash,46,32148,1478808,5/27/2018,6/20/2025
+15,Norbie Toffolini,Gongji,Champagne,White,Cloudy Bay,Paypal,32,17767,568544,2/25/2019,3/18/2026
+16,Si Tidbold,Santiaoshi,Riesling,Red,Cloudy Bay,GCash,35,42162,1475670,12/3/2019,11/23/2025
+17,Burg Lamprey,Tartagal,Cabernet Sauvignon,White,Catena Zapata,GCash,1,25086,25086,7/8/2019,3/1/2026
+18,Vidovic Aulton,Tāklisah,Riesling,Rosé,Catena Zapata,Card,41,10961,449401,12/13/2019,4/8/2026
+19,Kylynn Setterfield,Puncaksari,Shiraz,White,Veuve Clicquot,Card,13,42499,552487,4/3/2017,12/4/2025
+20,Heidie Banat,Balitai,Pinot Noir,White,Catena Zapata,Card,49,14868,728532,10/27/2016,12/23/2025
+21,Nolly MacElane,Qijiawan,Rosé,Rosé,Robert Mondavi Winery,Cash,3,33349,100047,1/14/2018,3/30/2025
+22,Dale Capstake,Liuzuo,Shiraz,Red,Cloudy Bay,GCash,12,47460,569520,10/14/2016,4/20/2026
+23,Timmie Hayford,Hefei,Moscato,Rosé,Antinori,Paypal,46,39955,1837930,12/22/2017,9/22/2025
+24,Leeland Fellgate,Al Jīzah,Chardonnay,Rosé,Château Lafite Rothschild,Paypal,5,32565,162825,6/4/2017,7/23/2025
+25,Netty Craske,Rominimbang,Cabernet Sauvignon,Rosé,Château Lafite Rothschild,GCash,27,18288,493776,5/17/2017,7/22/2025
+26,Emmey Driscoll,Burla,Merlot,Rosé,Catena Zapata,Cash,6,40221,241326,10/16/2015,5/11/2025
+27,Godwin Topley,Paris 15,Chardonnay,White,Robert Mondavi Winery,Card,13,32780,426140,12/21/2018,12/6/2025
+28,Sybil Brettor,Kalawit,Riesling,Red,Veuve Clicquot,Card,8,8959,71672,3/2/2017,1/8/2025
+29,Yulma Jezzard,Longyuanba,Moscato,Dessert,Moët & Chandon,GCash,11,38360,421960,2/6/2018,8/19/2025
+30,Stinky Cisar,Tianjiazhuang,Moscato,Sparkling,Moët & Chandon,Paypal,16,26248,419968,12/5/2019,4/19/2025
+31,Kailey Whaplington,Wulijie,Shiraz,Red,Veuve Clicquot,GCash,13,25998,337974,10/28/2018,12/27/2025
+32,Stanly Justun,Kazimierz Dolny,Cabernet Sauvignon,Sparkling,Penfolds,GCash,9,34646,311814,11/14/2015,2/19/2025
+33,Kirbie Yellowlee,Hinunangan,Sauvignon Blanc,Dessert,Penfolds,Paypal,49,16762,821338,8/13/2018,2/21/2026
+34,Dionis Ruane,Hisings Kärra,Cabernet Sauvignon,Rosé,Catena Zapata,Cash,50,35026,1751300,10/28/2017,12/3/2025
+35,Merl Gives,Hamm,Riesling,Dessert,Antinori,Paypal,8,40671,325368,12/24/2015,1/20/2025
+36,Dalston Kattenhorn,Koźmin Wielkopolski,Merlot,Dessert,Château Lafite Rothschild,Paypal,36,36048,1297728,8/27/2017,9/20/2025
+37,Vanni Gildersleeve,Bambor,Riesling,Red,Barefoot,Cash,6,31056,186336,12/7/2015,10/8/2025
+38,Merilee Stollmeier,Trbovlje,Cabernet Sauvignon,White,Antinori,Paypal,46,27203,1251338,4/1/2016,4/5/2025
+39,Josephina Luc,Camingawan,Rosé,Red,Château Lafite Rothschild,Cash,3,34462,103386,3/28/2019,5/16/2025
+40,Tate Nary,Madura,Pinot Noir,Red,Domaine de la Romanée-Conti,Paypal,33,22042,727386,9/4/2015,3/13/2025
+41,Karil Huntington,Kuntong,Rosé,Dessert,Robert Mondavi Winery,Card,5,19618,98090,9/26/2018,5/25/2025
+42,Lindsey Blindermann,Penglai,Sauvignon Blanc,Dessert,Robert Mondavi Winery,Cash,20,18485,369700,2/28/2016,9/2/2025
+43,Burton Mattiessen,Połomia,Pinot Noir,Dessert,Veuve Clicquot,Paypal,45,34178,1538010,7/8/2016,1/27/2026
+44,Miller Maty,Sipe Sipe,Rosé,Rosé,Moët & Chandon,Cash,12,23185,278220,4/9/2020,6/4/2025
+45,Burr Bakewell,Delod Pangkung,Cabernet Sauvignon,Red,Cloudy Bay,GCash,39,19258,751062,3/14/2017,1/31/2025
+46,Shandie Eaddy,Jiehu,Merlot,Sparkling,Barefoot,Cash,43,9683,416369,8/2/2015,7/10/2025
+47,Hayward Mewhirter,Wahang Dua,Pinot Noir,Sparkling,Catena Zapata,Card,26,7336,190736,9/4/2018,4/27/2025
+48,Viola Megarrell,Haolaishan,Champagne,Rosé,Cloudy Bay,Paypal,8,31458,251664,1/1/2016,12/18/2025
+49,Dennie Diggar,Oslo,Cabernet Sauvignon,Red,Veuve Clicquot,Cash,29,39326,1140454,10/25/2019,12/30/2025
+50,Meade Haspineall,Ujar,Champagne,Red,Moët & Chandon,GCash,37,24676,913012,10/27/2018,11/28/2025
+51,Shem Quadri,Ayia Napa,Shiraz,White,Penfolds,Card,36,23393,842148,8/2/2017,10/16/2025
+52,Ulises Mather,Jieguanting,Rosé,Red,Domaine de la Romanée-Conti,Paypal,33,40824,1347192,4/17/2017,4/18/2025
+53,Westbrooke Lathe,Alegrete,Rosé,White,Catena Zapata,Cash,48,29019,1392912,1/16/2016,11/14/2025
+54,Lauren Vyse,Mompós,Champagne,Dessert,Moët & Chandon,GCash,25,9715,242875,8/16/2017,7/29/2025
+55,Genevieve Vescovini,Ulaan-Uul,Merlot,Rosé,Robert Mondavi Winery,Paypal,43,28746,1236078,9/20/2018,1/4/2026
+56,Cirillo Vuitte,Bil‘īn,Merlot,Red,Barefoot,GCash,7,43484,304388,7/15/2018,5/1/2025
+57,Shellysheldon Walentynowicz,Ivanovka,Merlot,Red,Barefoot,GCash,35,10933,382655,2/27/2017,2/9/2026
+58,Tynan Derwin,Pengshi,Merlot,Rosé,Moët & Chandon,Cash,38,28079,1067002,1/18/2018,9/5/2025
+59,Evered Lott,Lingda,Chardonnay,Dessert,Cloudy Bay,Card,1,10429,10429,4/15/2017,12/26/2025
+60,Deborah Embra,Saḩāb,Sauvignon Blanc,Red,Cloudy Bay,Cash,2,9176,18352,11/13/2018,10/20/2025
+61,Rebekah Thunnerclef,Messíni,Sauvignon Blanc,Dessert,Cloudy Bay,GCash,4,7180,28720,12/11/2018,3/19/2025
+62,Jamaal Blaschke,Cuenca,Riesling,Rosé,Catena Zapata,Card,42,6492,272664,9/5/2015,3/7/2026
+63,Irena Klagges,Niamey,Pinot Noir,White,Barefoot,Card,31,31568,978608,11/22/2017,4/3/2026
+64,Kerrill Ondrusek,Turan,Champagne,Rosé,Penfolds,GCash,48,26246,1259808,8/20/2019,2/23/2026
+65,Beryle Baxandall,Sangpi,Rosé,Red,Château Lafite Rothschild,GCash,16,35132,562112,9/3/2019,6/1/2025
+66,Nissy Evason,Dagang,Champagne,White,Antinori,GCash,39,20042,781638,1/5/2018,10/2/2025
+67,Yalonda Broggelli,Arras,Riesling,White,Barefoot,Card,24,32867,788808,6/25/2017,3/29/2026
+68,Wolfgang Crowch,Tomiya,Cabernet Sauvignon,Sparkling,Moët & Chandon,GCash,18,27071,487278,9/18/2017,4/10/2026
+69,Cece Lindbergh,Jianshan,Shiraz,Red,Château Lafite Rothschild,Cash,42,28757,1207794,5/1/2016,12/18/2025
+70,Sidney Ceschi,Campos,Sauvignon Blanc,White,Château Lafite Rothschild,Cash,1,10489,10489,1/26/2016,9/19/2025
+71,Ddene Fullalove,Bertoua,Riesling,White,Barefoot,GCash,28,13060,365680,8/29/2019,8/5/2025
+72,Belva Lebbon,Lianhe,Rosé,Dessert,Robert Mondavi Winery,Paypal,37,14345,530765,3/12/2016,1/10/2025
+73,Keelby Mc Faul,Yalkhoy-Mokhk,Cabernet Sauvignon,Sparkling,Barefoot,Card,4,30556,122224,10/12/2015,3/14/2026
+74,Mylo Rowlatt,Yuewan,Shiraz,Sparkling,Moët & Chandon,Card,23,40550,932650,11/20/2017,11/30/2025
+75,Bret Antoinet,Siteki,Pinot Noir,Sparkling,Robert Mondavi Winery,Cash,45,23885,1074825,3/22/2017,4/9/2026
+76,Andreas Petschelt,Yisuhe,Pinot Noir,White,Cloudy Bay,Paypal,40,35201,1408040,4/23/2018,2/14/2025
+77,Jaclin Ionn,Taiyigong,Sauvignon Blanc,Rosé,Antinori,GCash,16,37668,602688,2/15/2017,10/26/2025
+78,Liva Brader,Kaolack,Cabernet Sauvignon,Sparkling,Barefoot,Cash,11,17731,195041,3/31/2017,4/18/2026
+79,Liam Loyley,Oslo,Merlot,White,Veuve Clicquot,Cash,14,32442,454188,6/15/2019,6/7/2025
+80,Egbert Skarman,Nancheng,Champagne,Sparkling,Penfolds,Paypal,34,39869,1355546,8/7/2016,2/18/2025
+81,Nathanial Simao,El Doncello,Shiraz,Sparkling,Château Lafite Rothschild,Card,6,44600,267600,8/3/2017,4/20/2026
+82,Javier Trace,Nai Harn,Cabernet Sauvignon,White,Moët & Chandon,Card,34,22034,749156,11/19/2018,3/18/2026
+83,Rosemarie MacAfee,Krajan Gajahmati,Chardonnay,Dessert,Penfolds,Cash,17,44578,757826,12/5/2018,7/6/2025
+84,Janey Zanicchi,Nancy,Shiraz,Sparkling,Château Lafite Rothschild,Card,14,15679,219506,12/17/2016,5/7/2026
+85,Amye Marvell,Sevsk,Rosé,Rosé,Veuve Clicquot,Card,45,6027,271215,12/11/2018,2/11/2025
+86,Corabella Geaves,Haparanda,Pinot Noir,Red,Château Lafite Rothschild,Cash,27,49809,1344843,4/1/2018,3/14/2026
+87,Zorina Beden,Lipa City,Moscato,Dessert,Catena Zapata,Card,14,30153,422142,7/26/2019,12/5/2025
+88,Winn Taunton,Caen,Champagne,Dessert,Barefoot,GCash,36,10556,380016,2/21/2017,7/25/2025
+89,Dmitri Bulpitt,Sut-Khol’,Champagne,Red,Cloudy Bay,Cash,8,42804,342432,7/27/2018,4/6/2025
+90,Nanny Swedeland,Trakai,Champagne,Sparkling,Catena Zapata,Paypal,7,48049,336343,3/16/2017,2/28/2026
+91,Ola Hartburn,Chengjiang,Pinot Noir,Rosé,Moët & Chandon,Card,35,30461,1066135,9/17/2018,3/15/2025
+92,Kyle Hazeldene,Caucete,Shiraz,White,Domaine de la Romanée-Conti,Card,5,38663,193315,2/11/2019,3/25/2025
+93,Camey Hurd,Yokohama,Rosé,Sparkling,Château Lafite Rothschild,Paypal,5,34843,174215,4/3/2018,11/26/2025
+94,Valentino Grahlmans,Nova Odesa,Merlot,Rosé,Moët & Chandon,Card,20,8530,170600,2/7/2017,4/18/2026
+95,Garvin Caress,Qingminghe,Riesling,Dessert,Penfolds,Paypal,39,43697,1704183,4/3/2018,5/2/2026
+96,Babbette Durrance,Myrzakent,Sauvignon Blanc,Red,Catena Zapata,Cash,26,31660,823160,12/11/2015,3/28/2025
+97,Valdemar Kobpal,Guantou,Moscato,Dessert,Catena Zapata,Cash,6,26901,161406,2/13/2017,11/5/2025
+98,Quinn Tregian,Salto,Rosé,Sparkling,Barefoot,GCash,47,19363,910061,5/12/2018,5/19/2025
+99,Westbrooke Duligal,Parksville,Merlot,Dessert,Barefoot,Cash,23,27177,625071,8/31/2019,1/16/2026
+100,Koenraad Devereux,Potou,Moscato,Rosé,Château Lafite Rothschild,GCash,44,21400,941600,2/16/2019,2/3/2026
+101,Corbin Nitti,Shouzhan,Cabernet Sauvignon,Dessert,Robert Mondavi Winery,Paypal,32,46325,1482400,5/27/2019,3/5/2026
+102,Shelly Farnaby,Wulan,Rosé,Red,Domaine de la Romanée-Conti,Card,37,43812,1621044,1/21/2016,1/19/2025
+103,Valeda Follet,Hantai,Rosé,Red,Veuve Clicquot,GCash,35,20307,710745,7/25/2019,2/12/2025
+104,Evanne Kubis,Pasłęk,Cabernet Sauvignon,Rosé,Domaine de la Romanée-Conti,Cash,16,14542,232672,9/17/2016,2/18/2025
+105,Glendon Pennino,Verkhniy Yasenov,Champagne,Sparkling,Penfolds,Card,19,18102,343938,9/3/2015,4/10/2025
+106,Mariellen Erskine Sandys,Horad Barysaw,Cabernet Sauvignon,Red,Veuve Clicquot,Cash,39,47621,1857219,3/18/2018,10/27/2025
+107,Noella Ellson,Rendian,Sauvignon Blanc,Rosé,Barefoot,Cash,10,49236,492360,1/16/2017,4/19/2025
+108,Stacie Tungate,Phra Khanong,Merlot,Dessert,Moët & Chandon,Cash,35,17844,624540,9/23/2016,3/15/2025
+109,Ewan Wringe,Oslo,Sauvignon Blanc,White,Barefoot,Card,10,19631,196310,4/23/2020,9/27/2025
+110,Sandro Wehnerr,Halton,Shiraz,Dessert,Robert Mondavi Winery,Card,2,23849,47698,4/26/2017,3/5/2026
+111,Lira Whytock,Santa Rosa,Pinot Noir,White,Penfolds,Cash,30,27927,837810,3/6/2019,1/16/2025
+112,Demetris Sheardown,Barreira,Chardonnay,Red,Veuve Clicquot,Card,49,44163,2163987,6/13/2018,7/29/2025
+113,Guilbert Worley,Vrané nad Vltavou,Cabernet Sauvignon,White,Catena Zapata,Paypal,3,16218,48654,12/30/2017,5/26/2025
+114,Urban Spurr,Blobo,Cabernet Sauvignon,Dessert,Domaine de la Romanée-Conti,Paypal,50,32456,1622800,10/19/2017,7/9/2025
+115,Hailee Druce,Ros’,Cabernet Sauvignon,Rosé,Barefoot,Card,11,34420,378620,6/4/2017,3/25/2026
+116,Gayle Opy,Uluale,Shiraz,Sparkling,Veuve Clicquot,GCash,32,42193,1350176,12/7/2015,6/15/2025
+117,Dixie Ullyott,Chuarrancho,Pinot Noir,Dessert,Penfolds,Paypal,30,39778,1193340,8/29/2015,4/9/2026
+118,Matti Hum,Shāhdādkot,Riesling,White,Veuve Clicquot,Paypal,16,20438,327008,11/2/2018,3/29/2026
+119,Tammie July,Tiandu,Champagne,White,Barefoot,GCash,18,12687,228366,5/12/2018,2/18/2026
+120,Concordia Bynert,Igreja,Champagne,White,Barefoot,GCash,45,46843,2107935,10/8/2016,5/3/2026
+121,Rivi Geharke,Kalnibolotskaya,Shiraz,Rosé,Moët & Chandon,Card,4,35268,141072,5/2/2018,3/21/2026
+122,Conway Castillon,Sovetskaya,Shiraz,Rosé,Veuve Clicquot,Card,43,38325,1647975,11/8/2017,1/7/2026
+123,Hedwig Oxbie,Arcueil,Rosé,Rosé,Catena Zapata,Paypal,43,28567,1228381,8/30/2019,6/3/2025
+124,Myrta Manning,Binawara,Chardonnay,Dessert,Penfolds,Paypal,14,11713,163982,11/4/2016,10/26/2025
+125,Larry Evetts,Kalangan,Champagne,Dessert,Cloudy Bay,GCash,5,17053,85265,11/14/2016,2/13/2026
+126,Joshuah Gamlyn,Ferraz de Vasconcelos,Sauvignon Blanc,Dessert,Moët & Chandon,Card,42,46247,1942374,3/27/2020,5/4/2026
+127,Josias Preece,Garoua,Riesling,Red,Robert Mondavi Winery,Card,3,39133,117399,2/28/2017,12/27/2025
+128,Dione Goodger,Skiáthos,Cabernet Sauvignon,White,Antinori,Card,14,16077,225078,10/22/2018,9/19/2025
+129,Carey Checketts,Middelburg,Moscato,Red,Cloudy Bay,Cash,22,37497,824934,1/23/2016,2/20/2026
+130,Buckie Slayford,Koceljeva,Riesling,Dessert,Cloudy Bay,GCash,47,25933,1218851,10/31/2015,5/9/2025
+131,Lyman Rubinsohn,Cinagrog Girang,Cabernet Sauvignon,Dessert,Robert Mondavi Winery,GCash,36,46268,1665648,8/18/2019,8/27/2025
+132,Xerxes Tindley,Baohe,Sauvignon Blanc,Sparkling,Domaine de la Romanée-Conti,Card,2,14223,28446,7/5/2018,12/12/2025
+133,Diahann Stayte,Chipoka,Chardonnay,Red,Robert Mondavi Winery,Cash,27,43591,1176957,4/18/2020,1/15/2025
+134,Marlie Impy,Velikovechnoye,Riesling,White,Penfolds,GCash,46,29611,1362106,8/10/2017,10/31/2025
+135,Michaela Ferencowicz,Íos,Champagne,Red,Antinori,Paypal,10,17293,172930,7/8/2017,10/19/2025
+136,Arabele Thring,Wonorejo,Rosé,Rosé,Barefoot,Cash,1,36209,36209,10/7/2016,12/17/2025
+137,Bogey Caswall,El Playón,Sauvignon Blanc,Sparkling,Barefoot,Paypal,42,15681,658602,2/17/2020,7/22/2025
+138,Brockie Aksell,Nîmes,Sauvignon Blanc,Dessert,Château Lafite Rothschild,GCash,2,39386,78772,2/13/2016,10/12/2025
+139,Dulce Faithfull,Lalagsan,Cabernet Sauvignon,White,Antinori,GCash,47,40553,1905991,10/28/2017,8/19/2025
+140,Anica Slorance,Tangga,Champagne,Red,Catena Zapata,Card,48,41617,1997616,9/18/2017,4/6/2026
+141,Inger Chrisp,Guansheng,Cabernet Sauvignon,Dessert,Barefoot,GCash,44,18574,817256,8/8/2018,8/28/2025
+142,Zilvia Rosenbarg,Lab,Rosé,Dessert,Barefoot,Cash,3,5843,17529,1/28/2019,12/13/2025
+143,Ethel Carvilla,Marapat,Champagne,Rosé,Barefoot,Card,40,45675,1827000,2/3/2019,5/9/2025
+144,Janeczka Breadon,Khanino,Shiraz,Sparkling,Robert Mondavi Winery,Paypal,47,33036,1552692,3/22/2018,4/22/2026
+145,Stacee Crispin,Yu’erhong,Champagne,White,Cloudy Bay,Cash,2,10130,20260,3/21/2018,1/15/2025
+146,Lucine Chate,Odivelas,Merlot,White,Château Lafite Rothschild,Card,6,27365,164190,5/31/2018,1/26/2026
+147,Burk Hambric,Puerto Natales,Shiraz,Sparkling,Catena Zapata,Paypal,34,5476,186184,9/19/2019,3/10/2026
+148,Eveline Kewzick,Ubaté,Shiraz,Rosé,Robert Mondavi Winery,Card,46,47081,2165726,10/25/2015,2/19/2026
+149,Yvonne Elphey,Sumbersari Wetan,Merlot,White,Catena Zapata,Card,36,38352,1380672,5/6/2016,12/2/2025
+150,Urbanus Minchi,Iznoski,Merlot,Red,Catena Zapata,Paypal,37,11655,431235,2/7/2016,3/6/2025
+151,Jo McIlreavy,Chengjiang,Rosé,Dessert,Catena Zapata,Paypal,16,41107,657712,11/29/2019,1/10/2025
+152,Talbert Stickland,Nigríta,Rosé,White,Moët & Chandon,Card,18,9329,167922,4/18/2020,1/5/2026
+153,Ibrahim Fann,Diwopu,Chardonnay,Rosé,Antinori,Paypal,36,43910,1580760,2/25/2016,6/24/2025
+154,Tana Vaulkhard,Tarauacá,Pinot Noir,Red,Catena Zapata,Cash,15,18252,273780,12/13/2017,10/9/2025
+155,Arch Scotford,Tantou,Cabernet Sauvignon,White,Robert Mondavi Winery,Paypal,35,19636,687260,6/5/2017,3/8/2026
+156,Maurise Storey,Longshan,Riesling,Rosé,Robert Mondavi Winery,GCash,5,13599,67995,11/4/2015,7/16/2025
+157,Everard Henrichs,Rizal,Shiraz,Red,Domaine de la Romanée-Conti,Paypal,38,11880,451440,4/13/2017,10/31/2025
+158,Zedekiah Kierans,Xingpinglu,Moscato,Sparkling,Moët & Chandon,Card,8,25957,207656,10/10/2017,3/31/2026
+159,Nikita Emanuelli,Madan,Pinot Noir,Rosé,Robert Mondavi Winery,Cash,47,25631,1204657,10/30/2015,1/21/2025
+160,Hayward Aubrey,Tierra Blanca,Riesling,Dessert,Château Lafite Rothschild,Paypal,48,48715,2338320,7/15/2017,2/3/2025
+161,Lindy Domange,Nador,Moscato,Rosé,Barefoot,Cash,28,44393,1243004,6/10/2017,6/26/2025
+162,Bernarr Petegree,Sukosari,Sauvignon Blanc,Sparkling,Antinori,Cash,2,38079,76158,10/10/2017,7/22/2025
+163,Adaline Golley,Motala,Sauvignon Blanc,Red,Catena Zapata,Cash,8,25056,200448,6/13/2019,2/2/2026
+164,Yulma Knowlys,Saurimo,Sauvignon Blanc,Dessert,Cloudy Bay,Paypal,27,45789,1236303,4/7/2018,2/28/2025
+165,Layne Grayley,Priboj,Riesling,Dessert,Antinori,GCash,41,22220,911020,4/25/2016,11/12/2025
+166,Heather Guidera,Železný Brod,Pinot Noir,White,Penfolds,Card,30,17287,518610,9/24/2015,5/13/2025
+167,Shayne Raynard,Pucheng,Shiraz,White,Moët & Chandon,Cash,17,6657,113169,4/4/2020,3/30/2025
+168,Caroljean Smye,Marly-le-Roi,Merlot,Red,Château Lafite Rothschild,GCash,16,30793,492688,5/14/2020,10/24/2025
+169,Catlaina Botwood,Chashan,Riesling,White,Barefoot,Cash,44,34067,1498948,2/4/2018,4/8/2025
+170,Berrie Sinton,Bozkow,Champagne,Dessert,Barefoot,Cash,29,34947,1013463,8/24/2018,4/24/2026
+171,Ruthy Marrable,Fengyang,Shiraz,White,Barefoot,Cash,14,47227,661178,3/23/2019,11/16/2025
+172,Skyler Cork,Mata de São João,Shiraz,Dessert,Penfolds,GCash,18,39626,713268,10/7/2019,5/17/2025
+173,Leslie Kob,El Vigía,Pinot Noir,Rosé,Domaine de la Romanée-Conti,Paypal,35,34339,1201865,6/17/2018,12/13/2025
+174,Mace Cheyenne,Duoxiang,Merlot,Red,Moët & Chandon,Cash,17,27086,460462,4/2/2016,2/24/2025
+175,Lavinie Lofthouse,Al ‘Ayzarīyah,Sauvignon Blanc,Red,Veuve Clicquot,Cash,3,24493,73479,9/4/2015,3/25/2025
+176,Sherm Zanetello,Ongjin,Chardonnay,Sparkling,Veuve Clicquot,Card,2,42724,85448,6/30/2016,11/21/2025
+177,Dennet Wallicker,Valencia,Sauvignon Blanc,Sparkling,Château Lafite Rothschild,Card,25,48478,1211950,10/5/2017,3/4/2026
+178,Jordanna Bendin,Tomar,Sauvignon Blanc,Sparkling,Antinori,GCash,41,16144,661904,8/6/2016,4/29/2026
+179,Brittni Chetham,Józefosław,Cabernet Sauvignon,Sparkling,Veuve Clicquot,Cash,40,13444,537760,6/17/2019,6/23/2025
+180,Jaime Churchward,Trŭn,Rosé,Sparkling,Château Lafite Rothschild,Cash,4,16786,67144,2/28/2020,4/21/2026
+181,Leora Peeters,Cabay,Champagne,Red,Domaine de la Romanée-Conti,Cash,4,46333,185332,6/15/2016,1/21/2026
+182,Yorker Keetch,Yangmaogong,Riesling,Sparkling,Catena Zapata,Cash,12,16328,195936,4/16/2020,9/7/2025
+183,Maura Keys,Trafaria,Rosé,Red,Domaine de la Romanée-Conti,Paypal,41,30314,1242874,7/16/2019,1/29/2026
+184,Harald Jaukovic,Xiangyang,Moscato,Dessert,Robert Mondavi Winery,Cash,31,35757,1108467,3/20/2018,3/12/2025
+185,Marianna McRitchie,Bueng Samakkhi,Riesling,White,Catena Zapata,Cash,33,25072,827376,11/19/2018,1/16/2025
+186,Angelita Mehew,Takeo,Moscato,Dessert,Penfolds,Paypal,25,31846,796150,4/3/2019,12/22/2025
+187,Linnell Leftridge,La Garenne-Colombes,Riesling,Sparkling,Barefoot,GCash,45,14415,648675,2/13/2017,5/15/2025
+188,Krystle Jackling,Villa Aglipay,Moscato,Rosé,Château Lafite Rothschild,Card,14,49544,693616,7/3/2019,3/8/2026
+189,Craig Di Carli,Queenstown,Champagne,Rosé,Domaine de la Romanée-Conti,GCash,31,28517,884027,4/28/2018,6/7/2025
+190,Daisie Valentim,Al Jubayhah,Sauvignon Blanc,Rosé,Cloudy Bay,Paypal,21,16614,348894,3/31/2018,11/21/2025
+191,Cris Wonfor,Roissy Charles-de-Gaulle,Sauvignon Blanc,Red,Moët & Chandon,Cash,35,30624,1071840,7/2/2016,8/13/2025
+192,Eydie Standish-Brooks,Hekou,Cabernet Sauvignon,Red,Veuve Clicquot,Paypal,16,7328,117248,7/2/2016,9/2/2025
+193,Gertrud Ambroisin,Luoxi,Shiraz,Red,Barefoot,GCash,46,42843,1970778,11/17/2019,2/25/2026
+194,Gayelord Wychard,Garko,Pinot Noir,Dessert,Catena Zapata,GCash,40,15187,607480,4/10/2019,11/13/2025
+195,Kaiser Barneville,Hengjiang,Pinot Noir,Rosé,Veuve Clicquot,Card,38,17265,656070,1/19/2016,1/11/2026
+196,Cynthea Geard,Koffiefontein,Pinot Noir,Sparkling,Moët & Chandon,GCash,49,8852,433748,2/16/2018,4/9/2025
+197,Derby Ilyinykh,Harrison,Rosé,Red,Cloudy Bay,Cash,42,46317,1945314,7/25/2019,4/19/2025
+198,Daryl McCrie,Tocota,Chardonnay,White,Robert Mondavi Winery,Paypal,42,30248,1270416,5/23/2017,3/20/2026
+199,Barbey Friskey,Hepingjie,Rosé,White,Château Lafite Rothschild,Card,20,13382,267640,3/21/2018,5/17/2025
+200,Bernardine Bruckental,Färjestaden,Cabernet Sauvignon,Dessert,Veuve Clicquot,Card,7,5856,40992,6/13/2018,3/27/2026
+201,Karim McKinn,Floreşti,Cabernet Sauvignon,White,Barefoot,Card,16,36089,577424,9/7/2016,5/30/2025
+202,Nickolas Benitti,Cheongju-si,Merlot,Red,Château Lafite Rothschild,Cash,3,30498,91494,11/22/2018,4/9/2026
+203,Erminie Wornham,Dafeng,Cabernet Sauvignon,Red,Penfolds,Cash,7,48440,339080,2/14/2018,3/31/2025
+204,Leah Starsmeare,Amfíkleia,Cabernet Sauvignon,Dessert,Barefoot,GCash,18,15300,275400,3/2/2019,6/22/2025
+205,Ros Lockhart,Qā’en,Champagne,Red,Barefoot,Paypal,32,43761,1400352,6/5/2016,12/16/2025
+206,Benton Breffitt,Lena,Chardonnay,Dessert,Antinori,GCash,42,19253,808626,5/18/2020,4/2/2026
+207,Georgeta Van Halle,Hacı Zeynalabdin,Cabernet Sauvignon,Red,Château Lafite Rothschild,Paypal,6,37159,222954,4/9/2019,2/7/2026
+208,Loretta Batterton,Nancy,Cabernet Sauvignon,Red,Antinori,Paypal,25,12472,311800,5/15/2019,2/9/2025
+209,Tatiania Amor,Monterrey,Champagne,Dessert,Barefoot,Card,11,10443,114873,1/1/2020,12/13/2025
+210,Corrie Daft,Xiatang,Chardonnay,Dessert,Robert Mondavi Winery,GCash,4,34025,136100,1/29/2018,8/8/2025
+211,Eleanore Smeal,Entradas,Sauvignon Blanc,Dessert,Cloudy Bay,Card,33,40401,1333233,7/12/2018,1/2/2025
+212,Robb Emmatt,Concepcion,Rosé,White,Catena Zapata,Paypal,17,15609,265353,7/1/2018,11/8/2025
+213,Farr Trevor,Muonio,Shiraz,Rosé,Robert Mondavi Winery,Paypal,49,29250,1433250,5/5/2018,4/18/2026
+214,Berta O'Fallowne,Sojo,Shiraz,Rosé,Château Lafite Rothschild,Cash,22,35937,790614,6/14/2019,2/17/2026
+215,Catlaina Meatyard,Yumani,Sauvignon Blanc,Sparkling,Domaine de la Romanée-Conti,Card,6,13350,80100,8/18/2019,5/11/2025
+216,Amber Cheasman,Anqing,Cabernet Sauvignon,Sparkling,Cloudy Bay,Paypal,40,45941,1837640,11/27/2018,7/28/2025
+217,Che Bulman,Hovd,Rosé,Rosé,Robert Mondavi Winery,Card,19,20371,387049,6/22/2017,3/19/2025
+218,Sondra Gother,Campo Grande,Champagne,Sparkling,Penfolds,Card,48,46786,2245728,3/24/2016,1/3/2026
+219,Sarene Freed,Bol’shoye Skuratovo,Chardonnay,White,Catena Zapata,Cash,22,37869,833118,4/18/2018,1/24/2026
+220,Sue Turton,Neuzina,Moscato,Dessert,Moët & Chandon,GCash,3,43096,129288,3/17/2019,8/16/2025
+221,Broddie Leates,Chatuchak,Shiraz,Dessert,Château Lafite Rothschild,Cash,3,39715,119145,6/22/2019,9/11/2025
+222,Saw Leighfield,Palpalá,Rosé,White,Château Lafite Rothschild,GCash,28,23713,663964,2/13/2016,10/14/2025
+223,Laney Fiddian,Charlton,Champagne,Red,Moët & Chandon,Cash,2,11950,23900,7/20/2017,6/12/2025
+224,Charline Baber,Sanquan,Riesling,Red,Moët & Chandon,Cash,2,36093,72186,7/29/2019,8/28/2025
+225,Sela Neames,Kalej,Moscato,Red,Catena Zapata,Card,47,16246,763562,9/14/2019,4/25/2026
+226,Leonhard Waliszewski,Schellenberg,Moscato,Sparkling,Cloudy Bay,Paypal,11,11849,130339,7/26/2018,11/6/2025
+227,Idalina Reddick,Hayang,Sauvignon Blanc,Dessert,Catena Zapata,Card,23,49599,1140777,7/5/2018,2/26/2025
+228,Raphaela Jacklings,Sumberrejo,Shiraz,Rosé,Barefoot,Paypal,3,22600,67800,4/8/2017,7/29/2025
+229,Sallee Ashbolt,Rongcheng,Pinot Noir,Red,Cloudy Bay,Paypal,15,28728,430920,1/26/2018,10/31/2025
+230,Diandra Almon,Nāṟay,Shiraz,Rosé,Domaine de la Romanée-Conti,Card,3,27199,81597,8/14/2016,12/10/2025
+231,Papagena Matveiko,Hato Mayor del Rey,Chardonnay,Rosé,Catena Zapata,Cash,2,21715,43430,12/9/2017,2/14/2025
+232,Cathryn Angove,Sigou,Pinot Noir,Sparkling,Domaine de la Romanée-Conti,Cash,38,45543,1730634,2/17/2017,3/21/2026
+233,Moreen Brunger,Lushikeng,Chardonnay,Dessert,Cloudy Bay,Cash,14,6828,95592,11/20/2016,2/7/2025
+234,Rachel Bampfield,Karema,Chardonnay,Rosé,Barefoot,Paypal,45,46024,2071080,12/25/2016,7/16/2025
+235,Dinny Carbin,Ghāro,Champagne,Red,Robert Mondavi Winery,Paypal,1,11254,11254,4/10/2019,8/24/2025
+236,Tonie Finnes,Cocorná,Rosé,Rosé,Cloudy Bay,GCash,17,23167,393839,9/7/2017,7/29/2025
+237,Lexie Colrein,Baiquesi,Shiraz,White,Barefoot,Card,27,27599,745173,6/5/2018,4/17/2025
+238,Geralda Rumgay,Rambatan,Moscato,Red,Domaine de la Romanée-Conti,GCash,50,21900,1095000,7/23/2017,2/28/2026
+239,Falito Greenshields,Lubukalung,Chardonnay,Rosé,Château Lafite Rothschild,GCash,45,26123,1175535,11/28/2019,4/16/2025
+240,Shaine Hayer,Floridablanca,Shiraz,Red,Robert Mondavi Winery,Card,1,46497,46497,2/13/2016,1/8/2025
+241,Judye Willshaw,Krasnokumskoye,Sauvignon Blanc,Dessert,Antinori,Cash,46,36811,1693306,11/19/2015,10/26/2025
+242,Rochella Jillett,Dongjiahe,Sauvignon Blanc,Rosé,Château Lafite Rothschild,Card,31,24674,764894,4/4/2016,1/6/2025
+243,Bartlet Coombs,Mariatana,Merlot,Red,Domaine de la Romanée-Conti,Cash,5,18779,93895,8/26/2019,12/3/2025
+244,Jacquenetta Leneham,Jiuxian,Champagne,Sparkling,Moët & Chandon,Card,39,19415,757185,8/22/2019,3/13/2025
+245,Noella Guild,Tempuran,Chardonnay,White,Veuve Clicquot,GCash,2,12733,25466,7/31/2018,6/11/2025
+246,Loretta Barbour,Maodao,Rosé,Dessert,Barefoot,Paypal,17,34359,584103,2/7/2018,1/1/2026
+247,Sheryl Mawditt,Wrocław,Champagne,Dessert,Barefoot,Cash,34,29672,1008848,10/28/2018,1/21/2026
+248,Carmine Readman,Choisy-le-Roi,Champagne,Sparkling,Barefoot,Card,19,28190,535610,7/25/2019,6/10/2025
+249,Dollie Louch,Tsiombe,Cabernet Sauvignon,Sparkling,Cloudy Bay,GCash,27,33930,916110,3/14/2018,4/3/2026
+250,Amii Redmain,Sergeyevka,Riesling,Dessert,Cloudy Bay,Cash,23,24289,558647,5/9/2016,8/1/2025
+251,Barbey Kee,Limbangan,Rosé,White,Penfolds,Cash,40,42703,1708120,7/9/2016,4/15/2026
+252,Gradeigh Rennix,Gaotian,Pinot Noir,Rosé,Robert Mondavi Winery,GCash,27,45474,1227798,5/3/2017,2/2/2026
+253,Candi Goaley,Paracambi,Riesling,Rosé,Barefoot,Card,48,27919,1340112,12/31/2019,1/10/2026
+254,Orelle Getten,Manturovo,Cabernet Sauvignon,Red,Cloudy Bay,Card,15,18759,281385,5/17/2016,4/2/2025
+255,Tobiah Chark,Cereté,Rosé,Red,Château Lafite Rothschild,GCash,36,18949,682164,4/6/2019,7/22/2025
+256,Shannen Hacquel,Sydney,Merlot,Rosé,Moët & Chandon,GCash,24,13500,324000,1/8/2017,1/14/2025
+257,Pierette Youings,Kozje,Chardonnay,Red,Robert Mondavi Winery,Paypal,6,22039,132234,6/29/2017,9/21/2025
+258,Beau Duprey,Nancun,Pinot Noir,White,Robert Mondavi Winery,Paypal,31,8698,269638,6/30/2018,1/14/2026
+259,Glen De Malchar,Azueira,Riesling,Red,Veuve Clicquot,Cash,9,33180,298620,11/21/2019,2/8/2026
+260,Samara Haffard,Baolong,Riesling,Rosé,Veuve Clicquot,Card,45,14624,658080,12/25/2018,11/22/2025
+261,Maisey Crossley,Hezhang,Cabernet Sauvignon,White,Robert Mondavi Winery,Cash,7,40551,283857,2/27/2018,8/8/2025
+262,Tallulah Binney,Angered,Pinot Noir,White,Penfolds,Card,9,39990,359910,7/11/2017,2/1/2025
+263,Ashley Darlington,Loúros,Cabernet Sauvignon,Dessert,Penfolds,GCash,7,10773,75411,8/30/2018,4/2/2026
+264,Phillip Espinay,Paka,Riesling,Rosé,Cloudy Bay,Card,19,27162,516078,3/30/2018,3/5/2025
+265,Pedro Hamil,Saint George's,Shiraz,Dessert,Barefoot,GCash,50,44971,2248550,1/31/2018,6/10/2025
+266,Margalit Kroch,Mazatenango,Cabernet Sauvignon,Sparkling,Robert Mondavi Winery,GCash,46,11180,514280,9/16/2018,1/31/2026
+267,Cora Peller,Tofol,Merlot,Sparkling,Antinori,Cash,6,41645,249870,2/4/2019,1/17/2025
+268,Stacie Van Geffen,Trelew,Rosé,Sparkling,Catena Zapata,GCash,22,39007,858154,9/21/2018,3/27/2026
+269,Farlay Culcheth,Yanwan,Merlot,Dessert,Domaine de la Romanée-Conti,GCash,34,22948,780232,2/14/2020,1/18/2026
+270,Joyan Holson,Shimeitang,Champagne,Rosé,Château Lafite Rothschild,Cash,12,19472,233664,10/29/2018,9/10/2025
+271,Alysia Petrasso,Sargatskoye,Moscato,Rosé,Robert Mondavi Winery,Card,9,25250,227250,11/23/2016,10/11/2025
+272,Sawyere Grigoryov,Jönköping,Riesling,Dessert,Robert Mondavi Winery,Paypal,29,16295,472555,2/10/2017,4/8/2025
+273,Paige Prigmore,Delft,Cabernet Sauvignon,Red,Barefoot,GCash,48,20891,1002768,4/28/2017,5/1/2026
+274,Lindon Ream,Sembungan Kidul,Riesling,Red,Domaine de la Romanée-Conti,Card,38,41048,1559824,12/3/2019,4/30/2025
+275,Pam Briat,Blučina,Merlot,White,Robert Mondavi Winery,Cash,25,36871,921775,10/10/2019,5/26/2025
+276,Alejoa Pressman,Ordynskoye,Shiraz,Red,Robert Mondavi Winery,GCash,12,40666,487992,6/2/2017,1/8/2025
+277,Jami Phillcock,Pontian,Riesling,White,Catena Zapata,GCash,13,36866,479258,7/7/2019,6/18/2025
+278,Bernardina Souter,Mehtar Lām,Merlot,Dessert,Catena Zapata,Cash,27,14626,394902,11/14/2019,5/9/2025
+279,Garry Kubes,Waajid,Chardonnay,Dessert,Veuve Clicquot,Paypal,49,21430,1050070,3/30/2018,5/13/2025
+280,Dunn Chestnutt,Inawashiro,Riesling,White,Antinori,Card,44,6679,293876,8/30/2019,1/19/2025
+281,Elsworth Pitkins,Michałów-Reginów,Riesling,Rosé,Cloudy Bay,Paypal,4,37322,149288,12/15/2017,6/4/2025
+282,Angel Wicken,Péruwelz,Rosé,Dessert,Moët & Chandon,Paypal,38,23719,901322,8/6/2016,2/28/2026
+283,Auroora Dunkinson,Vareš,Chardonnay,Rosé,Moët & Chandon,GCash,37,10616,392792,6/5/2017,5/1/2025
+284,Mireielle Keelinge,Anin,Sauvignon Blanc,White,Moët & Chandon,Card,2,48722,97444,5/29/2017,1/24/2025
+285,Klara Stennine,Subaykhān,Moscato,Sparkling,Veuve Clicquot,Paypal,30,39060,1171800,3/11/2020,8/11/2025
+286,Jolene Keatch,Codó,Moscato,Sparkling,Catena Zapata,Cash,27,30841,832707,12/9/2015,2/9/2025
+287,Deva Ivie,Cendagah,Pinot Noir,Dessert,Veuve Clicquot,Cash,1,34605,34605,12/25/2019,6/13/2025
+288,Dwayne Beavan,Santa María de Ipire,Cabernet Sauvignon,Red,Veuve Clicquot,Paypal,5,45391,226955,5/3/2020,1/23/2025
+289,Philomena Brew,Pinillos,Shiraz,Sparkling,Veuve Clicquot,GCash,7,26439,185073,11/20/2016,1/23/2026
+290,Cahra Tommeo,Bukitkemuning,Champagne,Rosé,Penfolds,GCash,19,19905,378195,8/7/2017,1/7/2026
+291,Valdemar Sills,Jiangtou,Rosé,Sparkling,Veuve Clicquot,Paypal,15,42176,632640,2/16/2020,10/19/2025
+292,Avis Bucham,Amiens,Merlot,White,Veuve Clicquot,GCash,25,24155,603875,4/2/2020,5/4/2025
+293,Drusilla Sawyer,Arvika,Sauvignon Blanc,Rosé,Domaine de la Romanée-Conti,Cash,5,12838,64190,4/7/2016,2/11/2025
+294,Wallache Heinschke,La Paz,Pinot Noir,White,Barefoot,Paypal,37,36449,1348613,7/15/2017,7/14/2025
+295,Karlene Dybell,Phra Pradaeng,Champagne,Sparkling,Catena Zapata,Paypal,44,14788,650672,8/24/2017,7/19/2025
+296,Aleksandr Glozman,Chengdong,Cabernet Sauvignon,Rosé,Robert Mondavi Winery,Paypal,8,7088,56704,8/5/2019,11/3/2025
+297,Marybeth Gravenor,Palca,Sauvignon Blanc,Dessert,Domaine de la Romanée-Conti,Card,48,45363,2177424,4/16/2016,12/27/2025
+298,Una Alliot,Soledar,Rosé,Rosé,Château Lafite Rothschild,GCash,39,31282,1219998,11/4/2018,3/8/2026
+299,Perren Aloigi,Zašová,Cabernet Sauvignon,Sparkling,Barefoot,GCash,23,45748,1052204,3/13/2016,9/15/2025
+300,Ivette Pietzner,Rasshevatskaya,Merlot,Dessert,Barefoot,GCash,10,24399,243990,7/10/2019,4/7/2025
+301,Donny Corlett,Remedios,Riesling,Dessert,Robert Mondavi Winery,Card,25,26494,662350,3/19/2016,9/29/2025
+302,Jolee Mitchinson,Morong,Sauvignon Blanc,Rosé,Penfolds,GCash,45,37349,1680705,6/6/2019,5/30/2025
+303,Shurlock Nussgen,Xianyan,Merlot,Dessert,Robert Mondavi Winery,Cash,34,44414,1510076,11/25/2017,2/16/2025
+304,Harley Blackah,Vale Flores,Shiraz,White,Catena Zapata,Paypal,41,31803,1303923,3/19/2020,5/1/2025
+305,Bridgette Shankland,Wangdian,Pinot Noir,Rosé,Veuve Clicquot,Card,39,23116,901524,9/14/2019,2/13/2026
+306,Fifine Tipton,Zhangping,Riesling,Sparkling,Veuve Clicquot,Cash,35,36617,1281595,4/17/2020,4/9/2025
+307,Celisse Whorf,Pontal,Moscato,Dessert,Antinori,Paypal,4,30632,122528,1/6/2018,3/29/2026
+308,Alanson Briscam,Songculan,Pinot Noir,White,Catena Zapata,GCash,38,9644,366472,9/1/2019,9/20/2025
+309,Cassondra Roussel,Ghormach,Cabernet Sauvignon,Sparkling,Antinori,GCash,17,24276,412692,7/7/2016,2/20/2026
+310,Annalise Arnett,Carpiquet,Merlot,Rosé,Moët & Chandon,GCash,9,15650,140850,8/14/2015,7/26/2025
+311,Norri Harsent,Lelystad,Moscato,Red,Moët & Chandon,GCash,14,38331,536634,5/17/2019,6/26/2025
+312,Giselle Schoales,Papringan,Moscato,Rosé,Cloudy Bay,Paypal,20,41465,829300,12/26/2016,6/15/2025
+313,Collie Bernadon,Blimbing,Cabernet Sauvignon,Red,Robert Mondavi Winery,GCash,49,23206,1137094,1/25/2016,11/29/2025
+314,Maxie Doyle,Udon Thani,Chardonnay,Red,Antinori,Paypal,15,23807,357105,11/5/2018,2/14/2026
+315,Edi Logan,Mstsislaw,Merlot,Dessert,Domaine de la Romanée-Conti,GCash,2,32988,65976,1/5/2017,10/12/2025
+316,Hastie Proud,Cibungur,Sauvignon Blanc,Dessert,Catena Zapata,GCash,23,24282,558486,9/24/2015,6/19/2025
+317,Flint Januszkiewicz,Cereté,Shiraz,Rosé,Antinori,Cash,40,29734,1189360,1/8/2017,12/28/2025
+318,Herrick Tethcote,Zwierzyniec,Pinot Noir,Dessert,Antinori,Card,14,29292,410088,3/19/2017,5/5/2025
+319,Dannye Whaley,Shakhtars’k,Pinot Noir,Red,Cloudy Bay,Paypal,40,48006,1920240,12/2/2018,1/29/2025
+320,Lola Noulton,Bulualto,Chardonnay,Rosé,Domaine de la Romanée-Conti,Card,25,6474,161850,9/11/2018,4/4/2025
+321,Barris Janovsky,Tangshan,Sauvignon Blanc,White,Robert Mondavi Winery,GCash,42,12676,532392,11/30/2015,3/6/2025
+322,Christoffer Yetton,Stockholm,Champagne,Red,Château Lafite Rothschild,Card,5,44147,220735,10/16/2015,4/4/2026
+323,Robbie Wells,Swedru,Champagne,White,Veuve Clicquot,Card,6,46414,278484,2/26/2020,7/14/2025
+324,Lynnelle McFie,Barr,Rosé,Red,Catena Zapata,GCash,44,34311,1509684,5/16/2016,4/16/2026
+325,Erina Maciejewski,Picoto,Riesling,Rosé,Barefoot,Paypal,20,20673,413460,3/14/2016,12/24/2025
+326,Illa Prime,Luofang,Pinot Noir,Sparkling,Veuve Clicquot,Cash,43,21209,911987,9/7/2019,4/30/2025
+327,Pippa Trusler,Qui Nhon,Chardonnay,Dessert,Robert Mondavi Winery,GCash,17,16193,275281,1/26/2017,3/29/2026
+328,Nial Kamall,Tulu Bolo,Pinot Noir,Red,Barefoot,GCash,29,8409,243861,5/3/2016,5/20/2025
+329,Dedra Breed,Lampa,Champagne,White,Antinori,GCash,26,49399,1284374,2/24/2018,7/22/2025
+330,Gibbie Yekel,Bekwai,Champagne,White,Catena Zapata,Card,3,31119,93357,11/24/2016,12/23/2025
+331,Ethel Eglese,Dingtao,Riesling,Dessert,Robert Mondavi Winery,Card,2,33406,66812,8/10/2017,1/18/2025
+332,Lindy Clacey,Kalyny,Moscato,White,Catena Zapata,Cash,41,12004,492164,5/26/2016,1/15/2025
+333,Emerson Troth,Souto,Champagne,Red,Robert Mondavi Winery,Paypal,35,34518,1208130,5/8/2020,2/5/2026
+334,Traver Dommett,Boyeros,Chardonnay,Rosé,Barefoot,Paypal,30,29535,886050,2/7/2019,7/6/2025
+335,Harman Garrattley,Challhuahuacho,Chardonnay,White,Domaine de la Romanée-Conti,Cash,32,28571,914272,5/22/2016,4/9/2026
+336,Pete Quinn,Tambo Grande,Sauvignon Blanc,Dessert,Penfolds,Paypal,24,36643,879432,12/20/2019,4/3/2026
+337,Pierrette Gianettini,Stockholm,Pinot Noir,Rosé,Veuve Clicquot,GCash,34,14300,486200,10/25/2017,1/22/2025
+338,Ash Gulliford,Sogati,Cabernet Sauvignon,Red,Catena Zapata,Paypal,31,25476,789756,12/3/2017,4/27/2025
+339,Cleve Hardwin,Huskvarna,Champagne,Red,Antinori,Card,23,28841,663343,10/15/2019,4/17/2025
+340,Padget Tourne,Viking,Sauvignon Blanc,Rosé,Barefoot,Card,12,42038,504456,6/13/2016,5/3/2026
+341,Jaclyn Tinmouth,Bazha,Moscato,Dessert,Antinori,Cash,46,42946,1975516,8/28/2018,6/23/2025
+342,Ronnie Loosely,Sydney,Cabernet Sauvignon,Dessert,Domaine de la Romanée-Conti,GCash,10,36036,360360,10/4/2019,1/14/2026
+343,Roxi Newland,Novogurovskiy,Sauvignon Blanc,Red,Antinori,Cash,34,22216,755344,8/8/2016,4/5/2026
+344,Wilmer Bowler,Krotoszyn,Cabernet Sauvignon,Dessert,Moët & Chandon,Cash,4,18709,74836,9/20/2016,4/20/2026
+345,Perry Edelheit,Djibo,Sauvignon Blanc,White,Château Lafite Rothschild,Cash,44,11459,504196,10/6/2017,11/23/2025
+346,Anna-diane Strettell,Cibetung Dua,Merlot,Sparkling,Barefoot,GCash,39,39165,1527435,3/8/2020,1/16/2025
+347,Teodoor Grocott,Phitsanulok,Sauvignon Blanc,White,Penfolds,Paypal,33,31772,1048476,6/24/2017,7/28/2025
+348,Lavena Gathercoal,Pucallpa,Chardonnay,Red,Penfolds,Cash,35,19662,688170,11/23/2019,4/12/2026
+349,Daron Aries,Norrköping,Rosé,White,Veuve Clicquot,Card,4,12079,48316,2/25/2017,3/25/2025
+350,Phil Ciccottio,Hermosa,Chardonnay,Dessert,Château Lafite Rothschild,Card,36,41304,1486944,5/8/2016,10/13/2025
+351,Leigha Maryon,Wuppertal,Merlot,Rosé,Barefoot,Cash,33,23580,778140,8/6/2016,3/12/2025
+352,Lorenzo Fearnill,Garešnica,Sauvignon Blanc,White,Penfolds,Cash,2,8535,17070,12/5/2016,7/30/2025
+353,Terencio Branscombe,Łaziska Górne,Pinot Noir,Rosé,Penfolds,Paypal,13,40172,522236,2/23/2019,9/18/2025
+354,Ulises Clemencon,San José de Bocay,Riesling,Dessert,Domaine de la Romanée-Conti,Cash,31,14448,447888,6/20/2018,3/6/2026
+355,Inigo Beddard,Vikbolandet,Moscato,Sparkling,Barefoot,GCash,8,41640,333120,2/17/2016,3/10/2025
+356,Aaren Arangy,Javorník,Sauvignon Blanc,Red,Domaine de la Romanée-Conti,GCash,6,47511,285066,9/13/2018,4/16/2026
+357,Trev McConville,Xunzhai,Cabernet Sauvignon,Red,Penfolds,Card,1,45297,45297,5/19/2016,1/14/2025
+358,Danyette Saxelby,Várzea da Serra,Riesling,Dessert,Catena Zapata,GCash,22,5297,116534,11/11/2018,3/14/2026
+359,Natalina Gwyn,Phatthana Nikhom,Rosé,Sparkling,Château Lafite Rothschild,Cash,23,14818,340814,7/30/2018,8/24/2025
+360,Maia Pearl,Shashi,Rosé,White,Antinori,Paypal,14,15306,214284,2/11/2018,12/14/2025
+361,Port Scantlebury,‘Anjarah,Merlot,Rosé,Catena Zapata,Cash,42,32484,1364328,12/22/2017,3/29/2026
+362,Kial Christofor,Huinca Renancó,Sauvignon Blanc,Red,Barefoot,Paypal,26,37316,970216,2/26/2020,8/1/2025
+363,Wren Esplin,Villejuif,Rosé,Sparkling,Barefoot,Paypal,43,32630,1403090,9/19/2017,1/16/2026
+364,Dorotea Bento,Spitsevka,Chardonnay,White,Moët & Chandon,Card,1,46108,46108,5/11/2018,3/18/2025
+365,Tori MacMarcuis,Xundian,Chardonnay,Dessert,Château Lafite Rothschild,Cash,10,39668,396680,7/6/2018,2/18/2025
+366,Samantha Grayley,Shangyang,Champagne,White,Château Lafite Rothschild,Card,33,44361,1463913,8/28/2016,1/26/2026
+367,Nikolos Boat,Zhuangke,Pinot Noir,Dessert,Penfolds,Card,37,29185,1079845,9/30/2017,4/7/2026
+368,Constantina Fulker,Tavricheskoye,Chardonnay,Sparkling,Antinori,GCash,24,41907,1005768,4/11/2016,2/11/2025
+369,Nathanil Kiloh,Moca,Moscato,Sparkling,Antinori,GCash,45,7850,353250,7/21/2017,3/14/2025
+370,Zacherie Bramsom,Dazaifu,Merlot,White,Château Lafite Rothschild,Cash,17,45466,772922,10/9/2016,3/8/2026
+371,Larisa McLese,Piquillín,Shiraz,Rosé,Antinori,Paypal,45,18095,814275,2/9/2018,7/14/2025
+372,Geoff Rounsefell,Telsen,Pinot Noir,White,Barefoot,Card,10,27560,275600,10/6/2016,10/13/2025
+373,Christan Prinn,Kumla,Chardonnay,Rosé,Antinori,GCash,8,30690,245520,8/16/2015,5/7/2026
+374,Nels Deave,Kuching,Merlot,Sparkling,Robert Mondavi Winery,Paypal,10,38299,382990,5/26/2016,8/7/2025
+375,Barby Shearme,Hanna,Sauvignon Blanc,Sparkling,Penfolds,GCash,45,37908,1705860,6/17/2018,8/22/2025
+376,Essie Rolstone,Évosmos,Rosé,Rosé,Antinori,Card,41,36788,1508308,8/12/2015,4/30/2025
+377,Gerard Trevillion,Shorko,Moscato,Sparkling,Domaine de la Romanée-Conti,GCash,36,46465,1672740,7/8/2018,9/5/2025
+378,Tatum Jalland,Bureng,Champagne,Dessert,Catena Zapata,Card,15,49628,744420,11/30/2019,11/6/2025
+379,Carolina Leveret,Vychegodskiy,Pinot Noir,Red,Catena Zapata,GCash,23,31064,714472,9/24/2017,2/6/2026
+380,Hendrick Coon,Dampol,Sauvignon Blanc,White,Barefoot,GCash,18,46679,840222,12/3/2016,10/23/2025
+381,Farris Shurmore,Zhuozishan,Champagne,Red,Penfolds,Cash,45,12135,546075,10/25/2017,6/27/2025
+382,Margy Baigrie,Lipu,Moscato,Dessert,Penfolds,Paypal,48,20758,996384,9/1/2015,12/19/2025
+383,Almire Roman,Jiangkou,Pinot Noir,Rosé,Barefoot,Paypal,6,24099,144594,5/7/2020,1/28/2026
+384,Hortense Sego,Zhoupi,Cabernet Sauvignon,Rosé,Antinori,Paypal,23,15607,358961,12/13/2018,4/4/2026
+385,Robby Martine,Aubergenville,Sauvignon Blanc,Dessert,Château Lafite Rothschild,Cash,45,46423,2089035,12/19/2016,2/8/2025
+386,Conny Rumbelow,Xianren,Rosé,Dessert,Catena Zapata,GCash,7,29455,206185,6/23/2019,4/1/2025
+387,Faustina Gosselin,Giesteira,Merlot,White,Moët & Chandon,Card,18,31439,565902,4/22/2019,6/29/2025
+388,Amalita Tappin,Idkū,Cabernet Sauvignon,White,Cloudy Bay,Paypal,15,27104,406560,4/2/2018,11/7/2025
+389,Giacomo Cornborough,Verrettes,Merlot,Rosé,Cloudy Bay,Paypal,46,16259,747914,3/10/2018,3/4/2026
+390,Cherilyn Gages,Fryazino,Moscato,White,Robert Mondavi Winery,Cash,27,21115,570105,6/13/2017,2/5/2026
+391,Gisella Gergely,Fengchan,Cabernet Sauvignon,Red,Robert Mondavi Winery,Cash,42,42987,1805454,5/10/2017,1/31/2026
+392,Roscoe Lancetter,Bumirejo,Chardonnay,Sparkling,Cloudy Bay,Cash,40,6684,267360,2/5/2016,1/13/2025
+393,Hanna Dripp,Pedreira,Sauvignon Blanc,Dessert,Veuve Clicquot,GCash,17,24441,415497,9/19/2017,9/19/2025
+394,Fredelia Beig,Madaoua,Pinot Noir,Red,Cloudy Bay,Card,33,35775,1180575,7/18/2018,12/30/2025
+395,Adlai Swanton,Ural,Moscato,Rosé,Cloudy Bay,Paypal,15,5332,79980,8/15/2016,9/29/2025
+396,Sean Pollitt,Santa María del Real,Pinot Noir,Dessert,Robert Mondavi Winery,Card,49,11625,569625,3/3/2017,4/12/2026
+397,Catina Bulfoot,Leśnica,Shiraz,Sparkling,Château Lafite Rothschild,Card,10,25980,259800,4/16/2016,11/27/2025
+398,Elga Barten,Delmas,Rosé,White,Penfolds,Card,13,13625,177125,9/22/2015,9/22/2025
+399,Sandie Bantock,Al Maḩfid,Riesling,Rosé,Antinori,GCash,48,7796,374208,6/27/2016,6/21/2025
+400,Andriette Betje,Getulio,Shiraz,Red,Moët & Chandon,Card,47,35948,1689556,4/28/2017,11/20/2025
+401,Andros Rewbottom,Nkongsamba,Sauvignon Blanc,Rosé,Domaine de la Romanée-Conti,Cash,22,39566,870452,4/19/2020,1/21/2025
+402,Putnam Sutter,Korsze,Chardonnay,White,Catena Zapata,GCash,37,35146,1300402,7/8/2017,8/28/2025
+403,Sharla Fadell,København,Riesling,White,Antinori,Card,19,31857,605283,11/13/2018,3/30/2026
+404,Karmen Spennock,Koshki,Riesling,White,Robert Mondavi Winery,Cash,10,32621,326210,5/27/2017,9/5/2025
+405,Hedwig Frend,Casal da Anja,Sauvignon Blanc,Red,Catena Zapata,Cash,47,40793,1917271,6/24/2016,5/31/2025
+406,Shayla Juan,Reston,Cabernet Sauvignon,Sparkling,Barefoot,Card,10,49494,494940,5/17/2020,6/21/2025
+407,Arlette Sole,Seremban,Riesling,Sparkling,Robert Mondavi Winery,Card,2,26037,52074,1/6/2020,6/3/2025
+408,Loria Onion,Austin,Chardonnay,Dessert,Château Lafite Rothschild,Paypal,13,42295,549835,10/1/2019,9/7/2025
+409,Abra Dewey,Sinanju,Merlot,Sparkling,Robert Mondavi Winery,GCash,10,24831,248310,7/31/2018,2/4/2026
+410,Rasla Shillabeare,Xiapu,Chardonnay,Sparkling,Robert Mondavi Winery,GCash,23,34769,799687,5/27/2016,6/3/2025
+411,Sashenka Davey,Mirny,Riesling,Sparkling,Robert Mondavi Winery,Cash,33,13443,443619,8/27/2015,4/8/2026
+412,Golda Groundwater,São Filipe,Moscato,Dessert,Robert Mondavi Winery,Card,32,22560,721920,6/25/2017,1/10/2026
+413,Keven Grubey,Muxagata,Rosé,White,Catena Zapata,Card,27,36205,977535,5/24/2017,1/29/2026
+414,Sukey Perrycost,Karatau,Cabernet Sauvignon,Sparkling,Domaine de la Romanée-Conti,GCash,40,14932,597280,1/4/2018,7/26/2025
+415,Christal Hamer,Ma‘lūlā,Sauvignon Blanc,Red,Moët & Chandon,GCash,38,42700,1622600,10/10/2015,4/30/2026
+416,Giselbert Crack,Nikinci,Cabernet Sauvignon,Red,Catena Zapata,GCash,23,24857,571711,12/10/2015,2/15/2026
+417,Danny Benninck,Dingtao,Sauvignon Blanc,Sparkling,Cloudy Bay,Card,38,7813,296894,2/17/2018,3/9/2026
+418,Karita Vardon,Lyon,Riesling,White,Domaine de la Romanée-Conti,Card,6,10914,65484,10/6/2016,4/16/2025
+419,Jorie Stoke,Pailitas,Moscato,Rosé,Cloudy Bay,Cash,16,40439,647024,3/9/2020,2/16/2026
+420,Analise Foxley,Ma’an,Moscato,White,Robert Mondavi Winery,Paypal,36,21353,768708,11/7/2016,7/3/2025
+421,Esteban Filkov,Qijia,Chardonnay,Rosé,Veuve Clicquot,Paypal,44,17404,765776,9/1/2017,5/20/2025
+422,Carie Horley,Washington,Rosé,Sparkling,Domaine de la Romanée-Conti,Cash,30,37137,1114110,12/19/2017,11/28/2025
+423,Karylin Cuss,"Hospitalet De Llobregat, L'",Shiraz,Rosé,Antinori,Card,16,28816,461056,3/5/2016,4/19/2026
+424,Claybourne Pasque,Melíti,Riesling,White,Antinori,Card,17,6424,109208,8/10/2019,4/2/2025
+425,Lucien Fosdyke,Château-Richer,Moscato,Red,Veuve Clicquot,Card,46,44186,2032556,5/21/2020,1/16/2026
+426,Baxter Scaife,Bulusari,Riesling,Rosé,Cloudy Bay,Paypal,11,20310,223410,7/20/2018,3/30/2026
+427,Kimmi Cossem,Paris 13,Merlot,Sparkling,Château Lafite Rothschild,Paypal,34,35582,1209788,6/17/2016,4/2/2025
+428,Norina Royson,Xieyang,Chardonnay,Rosé,Moët & Chandon,Card,9,45742,411678,1/28/2017,2/4/2026
+429,Giuseppe Palek,Guofu,Riesling,Sparkling,Catena Zapata,GCash,16,29309,468944,12/5/2015,12/10/2025
+430,Templeton Stenet,Gasi,Riesling,White,Veuve Clicquot,Card,20,40903,818060,3/4/2020,2/4/2025
+431,Susannah Izakovitz,Vasilikón,Champagne,Rosé,Penfolds,Cash,27,46496,1255392,5/19/2020,12/29/2025
+432,Ty Mollatt,Dordrecht,Chardonnay,Dessert,Château Lafite Rothschild,Cash,4,37469,149876,12/23/2017,5/9/2025
+433,Kyla Cullin,Baltimore,Pinot Noir,Dessert,Catena Zapata,Cash,40,10263,410520,10/29/2016,8/31/2025
+434,Ethel Watterson,Nuasepu,Merlot,Dessert,Veuve Clicquot,Cash,34,35415,1204110,11/22/2015,1/14/2025
+435,Grantham Waryk,Cielmice,Shiraz,Rosé,Veuve Clicquot,Paypal,15,26688,400320,5/2/2017,9/23/2025
+436,Bartram Rodway,Revolucion,Riesling,Red,Domaine de la Romanée-Conti,Paypal,31,6067,188077,2/4/2018,9/15/2025
+437,Stanton Bubeer,Zaliznychne,Shiraz,Red,Barefoot,Cash,40,7345,293800,7/4/2019,1/6/2026
+438,Patten Lammerts,Kakaek,Shiraz,Rosé,Catena Zapata,GCash,19,13987,265753,4/1/2019,7/30/2025
+439,Lynett Durrington,Mandeman Daya,Pinot Noir,Dessert,Veuve Clicquot,Card,4,32992,131968,7/27/2018,11/8/2025
+440,Staffard Snewin,Cantoria,Riesling,Rosé,Domaine de la Romanée-Conti,Paypal,11,47380,521180,10/6/2018,6/24/2025
+441,Selma Wolledge,Gómfoi,Sauvignon Blanc,Red,Veuve Clicquot,Card,18,41609,748962,5/6/2017,2/18/2025
+442,Amalita Railton,Aurora,Champagne,Dessert,Robert Mondavi Winery,Cash,14,32707,457898,11/16/2015,1/17/2026
+443,Julie Matyukon,Xicheng,Sauvignon Blanc,Dessert,Veuve Clicquot,Paypal,28,14534,406952,5/9/2018,4/3/2026
+444,Lelia Wray,Binulasan,Riesling,Red,Domaine de la Romanée-Conti,Card,36,25518,918648,9/4/2015,8/14/2025
+445,Drucie Anneslie,Nanhuang,Shiraz,White,Château Lafite Rothschild,Card,14,32963,461482,3/3/2016,3/30/2025
+446,Dukey Blumfield,Caoping,Sauvignon Blanc,Dessert,Barefoot,Cash,35,8176,286160,11/27/2016,3/22/2026
+447,Herold Hatcher,Harding,Cabernet Sauvignon,Dessert,Veuve Clicquot,Card,25,7784,194600,10/4/2019,12/31/2025
+448,Sandra Di Napoli,Mityana,Moscato,Sparkling,Château Lafite Rothschild,Paypal,32,41820,1338240,7/25/2016,2/15/2025
+449,Fremont Buske,Cigalontang,Shiraz,Rosé,Robert Mondavi Winery,Paypal,22,32823,722106,12/19/2015,11/13/2025
+450,Gena Dioniso,Tanjungpecinan Utara,Chardonnay,Red,Barefoot,Cash,44,10090,443960,8/5/2016,3/23/2025
+451,Arleyne Gotecliffe,Guzhan,Chardonnay,Red,Cloudy Bay,GCash,45,36975,1663875,12/20/2018,1/4/2026
+452,Leroy Loalday,Dordrecht,Rosé,Rosé,Catena Zapata,Cash,36,49675,1788300,12/11/2018,8/4/2025
+453,Yvonne Cristofaro,Shido,Pinot Noir,Sparkling,Domaine de la Romanée-Conti,Paypal,21,22912,481152,7/12/2016,7/18/2025
+454,Mandie Davidwitz,Janowice,Riesling,Dessert,Cloudy Bay,Paypal,48,28529,1369392,2/8/2020,9/28/2025
+455,Hally Bodechon,Olinda,Cabernet Sauvignon,Rosé,Robert Mondavi Winery,Paypal,37,13152,486624,8/21/2018,5/2/2026
+456,Shanan Botwright,Jiancheng,Merlot,Sparkling,Antinori,GCash,4,5575,22300,3/31/2017,10/6/2025
+457,Vivia Joicey,Pedro Leopoldo,Riesling,Rosé,Moët & Chandon,GCash,31,16068,498108,4/6/2019,10/29/2025
+458,Charles Sandcroft,Göteborg,Moscato,Dessert,Catena Zapata,Cash,15,39129,586935,5/5/2018,12/14/2025
+459,Moshe Noakes,Langchi,Moscato,Rosé,Penfolds,GCash,5,13170,65850,8/29/2016,7/21/2025
+460,Ikey Dormer,Odolanów,Champagne,Rosé,Penfolds,Card,45,29584,1331280,8/12/2015,2/1/2025
+461,Desirae Geke,Esperantina,Pinot Noir,White,Veuve Clicquot,Cash,39,9980,389220,5/14/2020,7/4/2025
+462,Hort Ringrose,København,Sauvignon Blanc,Dessert,Cloudy Bay,GCash,7,23825,166775,5/15/2017,8/10/2025
+463,Artus Cottisford,Jakhaly,Sauvignon Blanc,Rosé,Penfolds,Cash,44,19872,874368,3/10/2020,5/2/2026
+464,Lawton Heymes,Weligama,Riesling,Sparkling,Cloudy Bay,GCash,3,30586,91758,4/8/2020,2/9/2025
+465,Seana Yashin,Outlook,Riesling,Rosé,Veuve Clicquot,Cash,7,12557,87899,4/26/2018,2/4/2026
+466,Selig Siaskowski,Batakte,Shiraz,Dessert,Robert Mondavi Winery,Paypal,35,36568,1279880,12/9/2016,2/19/2026
+467,Zonnya Lawfull,Pavshino,Pinot Noir,Red,Robert Mondavi Winery,Card,1,36927,36927,9/15/2016,3/24/2025
+468,Kimmie Whatling,Villa Nueva,Chardonnay,Sparkling,Robert Mondavi Winery,Paypal,49,35271,1728279,10/2/2016,3/10/2025
+469,Ginni Daal,Kinango,Chardonnay,Rosé,Domaine de la Romanée-Conti,GCash,45,45492,2047140,4/3/2020,1/18/2025
+470,Florella Schwant,Zgłobień,Sauvignon Blanc,Red,Catena Zapata,GCash,44,34798,1531112,6/5/2019,5/13/2025
+471,Corbett Sellwood,Port Saint John’s,Sauvignon Blanc,Sparkling,Catena Zapata,Cash,15,36960,554400,6/5/2016,8/15/2025
+472,Skye Snoxall,Sanfins,Chardonnay,Rosé,Antinori,Paypal,24,48831,1171944,5/12/2018,7/7/2025
+473,Rock Shoreman,Tyresö,Cabernet Sauvignon,Sparkling,Cloudy Bay,Cash,50,24308,1215400,7/14/2016,10/18/2025
+474,Lavinie Battershall,Gonghe,Chardonnay,Red,Veuve Clicquot,Cash,16,29723,475568,4/23/2019,3/4/2026
+475,Rita Yegorev,Yinping,Shiraz,White,Catena Zapata,Card,28,7004,196112,7/4/2016,9/11/2025
+476,Erskine Brounsell,Baizhu,Sauvignon Blanc,Sparkling,Barefoot,Card,48,43216,2074368,11/19/2018,11/14/2025
+477,Elna Wrack,Johor Bahru,Shiraz,White,Robert Mondavi Winery,Paypal,5,5784,28920,9/21/2015,2/7/2026
+478,Elset Brinkworth,Néa Péramos,Moscato,Rosé,Penfolds,Paypal,16,14573,233168,12/22/2019,10/6/2025
+479,Dyann Hartegan,Pushchino,Merlot,Dessert,Antinori,Paypal,50,31606,1580300,6/21/2019,11/1/2025
+480,Colas Amaya,Guitang,Pinot Noir,Red,Cloudy Bay,Card,22,22263,489786,8/14/2017,10/20/2025
+481,Gae Grevile,Ankazobe,Pinot Noir,White,Antinori,Card,31,25878,802218,8/31/2016,10/4/2025
+482,Ursa Zute,Tangqian,Riesling,Rosé,Barefoot,GCash,8,35888,287104,12/25/2017,10/10/2025
+483,Violette Toomer,Krajan Waturoyo,Chardonnay,Sparkling,Château Lafite Rothschild,GCash,34,8556,290904,1/8/2016,6/20/2025
+484,Alidia Petteford,Lazaro Cardenas,Champagne,Red,Barefoot,Cash,47,30550,1435850,5/3/2019,2/10/2025
+485,Jefferey Scopyn,Timbulsari,Riesling,Sparkling,Catena Zapata,GCash,40,25973,1038920,4/7/2018,2/6/2026
+486,Vinnie Asbery,Hengli,Riesling,White,Catena Zapata,Paypal,13,31517,409721,3/11/2017,2/2/2025
+487,Karon Bradmore,Saint Joseph,Chardonnay,Rosé,Cloudy Bay,Cash,42,16002,672084,8/31/2015,9/24/2025
+488,Bunny Ebenezer,Bongao,Pinot Noir,Dessert,Catena Zapata,Card,42,41712,1751904,7/20/2019,6/25/2025
+489,Heinrick Wannan,Wutun,Sauvignon Blanc,Red,Robert Mondavi Winery,Cash,13,37638,489294,9/15/2016,8/4/2025
+490,Flss McLarens,Raminho,Riesling,Sparkling,Domaine de la Romanée-Conti,Cash,17,38207,649519,8/28/2019,4/21/2025
+491,Clayton Hayter,Khadyzhensk,Merlot,White,Veuve Clicquot,Paypal,40,16924,676960,9/11/2019,1/15/2025
+492,Dun Naisey,Nantou,Chardonnay,Red,Catena Zapata,Card,6,34786,208716,1/6/2019,8/10/2025
+493,Robbie Teare,Moriguchi,Riesling,Sparkling,Domaine de la Romanée-Conti,Paypal,27,30063,811701,5/10/2020,1/5/2025
+494,Moll Trye,Xiyang,Rosé,Red,Catena Zapata,Card,15,8274,124110,8/15/2019,3/11/2026
+495,Mada Stride,Qing’an,Rosé,Rosé,Moët & Chandon,GCash,27,44856,1211112,12/22/2017,1/28/2025
+496,Jasmin Harrigan,Tamontaka,Cabernet Sauvignon,White,Barefoot,Cash,30,17115,513450,1/10/2017,4/28/2025
+497,Erik Gill,Stenungsund,Shiraz,Rosé,Robert Mondavi Winery,Cash,12,13441,161292,10/14/2015,2/22/2025
+498,Charles Weir,Stockholm,Shiraz,Red,Domaine de la Romanée-Conti,Cash,30,27352,820560,6/4/2019,6/18/2025
+499,Herold Burrells,Masindi,Rosé,Dessert,Robert Mondavi Winery,GCash,50,9609,480450,4/5/2020,12/22/2025
+500,Alon Penbarthy,Pokrzywnica,Merlot,Sparkling,Château Lafite Rothschild,GCash,33,24582,811206,8/1/2016,10/1/2025
+501,Opalina Keeton,Kabir,Moscato,Sparkling,Domaine de la Romanée-Conti,Cash,6,41610,249660,12/6/2018,10/20/2025
+502,Teddie Catanheira,Carnaxide,Moscato,Sparkling,Antinori,Cash,47,23823,1119681,11/2/2015,6/30/2025
+503,Clarissa Zoppie,Zhongwei,Merlot,Sparkling,Penfolds,Cash,47,44085,2071995,12/17/2016,6/2/2025
+504,Katheryn Dwelly,Västerås,Pinot Noir,White,Domaine de la Romanée-Conti,GCash,20,39613,792260,3/27/2019,10/30/2025
+505,Auroora Kissack,Anju,Chardonnay,Rosé,Catena Zapata,GCash,23,29670,682410,9/8/2019,10/13/2025
+506,Man Sommer,Weyburn,Cabernet Sauvignon,Red,Cloudy Bay,Card,11,40522,445742,1/11/2017,11/8/2025
+507,Manuel Kybird,Malo,Chardonnay,Dessert,Moët & Chandon,Cash,12,24456,293472,12/24/2018,8/9/2025
+508,Leonid Beharrell,Port Washington,Champagne,White,Veuve Clicquot,Paypal,7,13845,96915,5/29/2016,4/15/2026
+509,Case Keunemann,Montréal,Champagne,Red,Veuve Clicquot,Paypal,21,47729,1002309,11/27/2019,3/8/2026
+510,Ulrica Challenor,Bata Tengah,Moscato,Sparkling,Moët & Chandon,GCash,10,14330,143300,5/21/2018,3/20/2026
+511,Issiah Nardrup,Gulbene,Pinot Noir,Red,Veuve Clicquot,Paypal,2,12154,24308,3/14/2017,1/20/2026
+512,Sharity Bolwell,Gaotai,Cabernet Sauvignon,White,Penfolds,Cash,14,28659,401226,7/18/2019,9/6/2025
+513,Angel Crebbin,Lille,Chardonnay,Sparkling,Moët & Chandon,Card,48,42320,2031360,12/12/2018,7/21/2025
+514,Denice Kippie,Zaragoza,Rosé,Rosé,Penfolds,Cash,35,6016,210560,5/4/2017,6/28/2025
+515,Jennee Muselli,Al Jawādīyah,Merlot,Red,Barefoot,Card,24,43872,1052928,12/24/2019,8/3/2025
+516,Trista Littrell,Sibreh,Riesling,Rosé,Cloudy Bay,GCash,25,36027,900675,8/19/2015,10/2/2025
+517,Quintin Dugood,Cachoeiras de Macacu,Cabernet Sauvignon,Red,Château Lafite Rothschild,GCash,14,18392,257488,9/15/2015,12/6/2025
+518,Geno Elvin,Castelo,Rosé,Sparkling,Antinori,Paypal,50,26378,1318900,4/19/2016,11/10/2025
+519,Seumas Gosnay,Shangqiu,Chardonnay,White,Catena Zapata,GCash,37,18760,694120,4/18/2018,3/9/2026
+520,Patrice Momford,Strzelin,Chardonnay,Rosé,Moët & Chandon,Paypal,45,13470,606150,4/9/2018,3/26/2025
+521,Maurene Norkett,Karangpao,Rosé,Sparkling,Domaine de la Romanée-Conti,Card,6,22780,136680,8/8/2016,2/15/2025
+522,Beatrisa Porson,Lamduan,Chardonnay,Dessert,Catena Zapata,GCash,26,34007,884182,4/3/2018,6/12/2025
+523,Minne O'Heneghan,Albardón,Pinot Noir,Dessert,Barefoot,Paypal,13,42188,548444,12/30/2019,10/18/2025
+524,Missy Livezley,Baiguan,Chardonnay,Rosé,Domaine de la Romanée-Conti,Card,27,19957,538839,11/28/2017,1/22/2026
+525,Ellene Hargraves,Muting,Riesling,White,Barefoot,Cash,32,31801,1017632,4/1/2020,2/6/2025
+526,Myron Swanbourne,Piteå,Merlot,Red,Catena Zapata,GCash,44,40079,1763476,2/16/2016,3/3/2026
+527,Miles Merman,Shiyuetian,Shiraz,Rosé,Penfolds,Cash,8,39816,318528,3/24/2018,10/27/2025
+528,Homere Curtis,Carcarañá,Cabernet Sauvignon,Sparkling,Robert Mondavi Winery,Card,18,30931,556758,11/12/2019,3/20/2026
+529,Maudie Clemas,Longjing,Moscato,Sparkling,Antinori,Cash,25,15787,394675,12/27/2019,4/6/2025
+530,Patty Brydone,Al Ḩumaydāt,Sauvignon Blanc,Red,Antinori,Card,26,48169,1252394,10/30/2016,2/25/2025
+531,Tedra Paolicchi,Sukowono,Rosé,Red,Cloudy Bay,Card,11,24726,271986,6/25/2018,4/27/2026
+532,Rowe Whiffen,Hadāli,Moscato,White,Robert Mondavi Winery,Paypal,25,44883,1122075,12/19/2018,5/30/2025
+533,Rocky Woodfine,Sanxiang,Pinot Noir,Dessert,Domaine de la Romanée-Conti,Paypal,13,16413,213369,4/17/2018,3/1/2025
+534,Dugald Rosenblath,Besançon,Champagne,Dessert,Domaine de la Romanée-Conti,Cash,32,16456,526592,9/6/2015,12/13/2025
+535,Caty Bravington,Huangtugang,Sauvignon Blanc,Rosé,Château Lafite Rothschild,Cash,1,5576,5576,4/3/2020,9/29/2025
+536,Elane Goodday,Shchëkino,Sauvignon Blanc,White,Cloudy Bay,GCash,28,15059,421652,7/15/2017,1/25/2026
+537,Paolo Swadlinge,Gubuk Daya,Sauvignon Blanc,Rosé,Robert Mondavi Winery,Paypal,40,33153,1326120,4/16/2020,11/30/2025
+538,Puff Shorter,Xiumei,Champagne,White,Robert Mondavi Winery,GCash,11,35227,387497,12/24/2016,3/6/2026
+539,Jelene Hebblethwaite,Zhendu,Merlot,Red,Penfolds,Card,8,32926,263408,3/22/2019,5/10/2025
+540,Tressa Madgin,Jelisavac,Shiraz,Dessert,Robert Mondavi Winery,Paypal,18,18820,338760,1/16/2018,5/16/2025
+541,Lian Bromwich,Banjar Kertasari,Shiraz,Sparkling,Domaine de la Romanée-Conti,GCash,49,42870,2100630,5/31/2019,3/16/2026
+542,Leila Avarne,Sandviken,Champagne,Red,Penfolds,Card,40,33908,1356320,8/9/2019,1/7/2026
+543,Shandra Callan,Nykarleby,Cabernet Sauvignon,Red,Moët & Chandon,GCash,2,21644,43288,6/2/2018,8/5/2025
+544,Francoise Keig,Agbor,Rosé,Dessert,Robert Mondavi Winery,Paypal,35,22874,800590,10/28/2019,8/18/2025
+545,Muire MacBean,Kelīshād va Sūdarjān,Sauvignon Blanc,Sparkling,Domaine de la Romanée-Conti,Cash,17,39669,674373,4/22/2018,4/30/2025
+546,Tisha Sinnett,Acatenango,Sauvignon Blanc,Rosé,Moët & Chandon,Paypal,19,41810,794390,6/1/2018,12/12/2025
+547,Fidelia Bulfoot,Billdal,Champagne,Dessert,Penfolds,Cash,40,26998,1079920,7/10/2016,5/29/2025
+548,Haily Doumic,Argir,Pinot Noir,Dessert,Catena Zapata,Card,3,46023,138069,10/26/2016,2/17/2025
+549,Salim Schowenburg,Junkou,Merlot,Dessert,Barefoot,GCash,46,23281,1070926,4/3/2019,6/3/2025
+550,Alene Scoullar,Huarong Chengguanzhen,Chardonnay,White,Domaine de la Romanée-Conti,GCash,32,15295,489440,3/12/2020,2/10/2026
+551,Auberta Fackrell,Tall Rif‘at,Moscato,White,Robert Mondavi Winery,Cash,2,41486,82972,10/29/2016,4/21/2025
+552,Hube Tilio,Mentougou,Riesling,Sparkling,Cloudy Bay,Paypal,26,18076,469976,6/3/2019,3/4/2026
+553,Sanders Toghill,Huangzhou,Pinot Noir,Rosé,Antinori,GCash,13,11287,146731,2/26/2019,6/23/2025
+554,Brigida Mushrow,Hanggan,Cabernet Sauvignon,Red,Château Lafite Rothschild,Paypal,22,11062,243364,8/15/2017,8/3/2025
+555,Celestina Tabrett,Tonggu,Cabernet Sauvignon,Red,Catena Zapata,Card,19,15427,293113,5/8/2019,8/15/2025
+556,Francisca Drage,Sanbao,Pinot Noir,Sparkling,Veuve Clicquot,Card,14,14471,202594,5/16/2018,12/10/2025
+557,Gherardo Pool,Al Qurayn,Moscato,Sparkling,Château Lafite Rothschild,Paypal,16,24057,384912,2/9/2019,7/25/2025
+558,Basile Liddiard,Enköping,Riesling,White,Robert Mondavi Winery,Cash,28,34141,955948,6/27/2016,4/12/2025
+559,Xenia Le Barr,San Pedro,Merlot,Sparkling,Moët & Chandon,Card,10,26989,269890,2/2/2018,2/3/2026
+560,Leroy Pagnin,Ombarade,Moscato,Dessert,Barefoot,Paypal,14,33516,469224,10/14/2017,2/2/2025
+561,Alma Stoven,Baykonyr,Cabernet Sauvignon,White,Château Lafite Rothschild,GCash,15,43070,646050,6/18/2019,6/11/2025
+562,Sara-ann Kuhlmey,Santa Cecília,Champagne,Dessert,Barefoot,Paypal,8,48547,388376,2/11/2016,4/30/2025
+563,Twyla Lydon,Swedru,Chardonnay,Dessert,Cloudy Bay,Paypal,31,10057,311767,7/12/2019,3/6/2025
+564,Alana Labusch,Langenburg,Champagne,Sparkling,Cloudy Bay,Paypal,49,9148,448252,7/31/2017,8/31/2025
+565,Arlee Stilwell,Tangzi,Riesling,Dessert,Penfolds,Cash,10,20123,201230,9/1/2017,7/9/2025
+566,Melinda Bairstow,Stanisław Górny,Moscato,Red,Cloudy Bay,Card,39,5587,217893,1/27/2018,3/17/2025
+567,Frannie Crockley,Depok,Shiraz,Red,Barefoot,Card,34,41913,1425042,7/26/2016,12/29/2025
+568,Lyndsey Dottridge,Mvomero,Moscato,Red,Robert Mondavi Winery,Cash,33,33428,1103124,11/9/2017,7/1/2025
+569,Diarmid Cornelleau,Colorado Springs,Merlot,White,Château Lafite Rothschild,Paypal,17,41467,704939,2/18/2019,2/17/2025
+570,Fanya Fobidge,Krasnaya Poyma,Rosé,Red,Catena Zapata,GCash,46,13087,602002,3/8/2019,6/22/2025
+571,Yankee Fearneley,Bafoulabé,Shiraz,Sparkling,Antinori,Card,45,11239,505755,3/19/2016,2/25/2026
+572,Sadie Hartzogs,Banyupoh,Champagne,White,Antinori,Cash,27,16589,447903,4/3/2017,9/17/2025
+573,Letti Harg,Kota Kinabalu,Moscato,White,Antinori,Card,19,17629,334951,11/28/2018,4/7/2026
+574,Garrick Marmon,Salaš Crnobarski,Riesling,Dessert,Veuve Clicquot,Paypal,3,17968,53904,7/10/2017,10/17/2025
+575,Gaultiero Trawin,Zhujiaqiao,Pinot Noir,Dessert,Cloudy Bay,Cash,48,43531,2089488,2/13/2018,10/22/2025
+576,Oralee Alejo,Central,Shiraz,Rosé,Robert Mondavi Winery,Cash,42,38968,1636656,5/24/2020,9/9/2025
+577,Bowie Loughrey,Kabac,Chardonnay,Rosé,Robert Mondavi Winery,GCash,9,16343,147087,2/16/2017,10/20/2025
+578,Berkly Drew,Bangunsari,Sauvignon Blanc,Rosé,Château Lafite Rothschild,Paypal,10,8041,80410,12/24/2015,3/24/2026
+579,Wilbert Trillow,Ning’an,Riesling,Dessert,Cloudy Bay,Card,17,27628,469676,1/22/2017,6/3/2025
+580,Tiffany Fifield,Lucheng,Riesling,Dessert,Cloudy Bay,GCash,41,9658,395978,10/31/2019,8/31/2025
+581,Gustavo Fuzzard,Jacksonville,Merlot,Red,Veuve Clicquot,Paypal,31,26056,807736,4/12/2020,2/26/2026
+582,Amble Carstairs,Vila Nova de Milfontes,Moscato,Sparkling,Cloudy Bay,GCash,13,31323,407199,3/18/2018,5/5/2025
+583,Harley Elsy,Qiganjidie,Moscato,Dessert,Château Lafite Rothschild,GCash,29,8885,257665,2/10/2016,8/21/2025
+584,Guss Mylan,Belverde,Rosé,Dessert,Antinori,Cash,20,25034,500680,9/2/2018,5/11/2025
+585,Tressa Endecott,Dzel,Shiraz,Red,Veuve Clicquot,GCash,20,14642,292840,5/30/2019,2/5/2025
+586,Darya Toderi,Zhanjiang,Merlot,White,Cloudy Bay,Paypal,23,40687,935801,8/11/2018,10/21/2025
+587,Brandie Hitschke,Suwaru,Merlot,Red,Penfolds,GCash,29,47100,1365900,1/7/2019,10/17/2025
+588,Frankie Weatherdon,Goshogawara,Champagne,White,Veuve Clicquot,Card,22,9354,205788,4/30/2017,3/27/2026
+589,Bryn Lernihan,Rushanzhai,Sauvignon Blanc,Sparkling,Barefoot,Cash,21,28407,596547,1/3/2020,2/15/2026
+590,Kerwin Metham,Arklow,Rosé,Sparkling,Château Lafite Rothschild,Cash,17,11685,198645,5/2/2017,6/1/2025
+591,Enrichetta Larver,Dawuhanmangli,Cabernet Sauvignon,Red,Barefoot,Paypal,42,24903,1045926,3/23/2018,2/27/2026
+592,Kalie Denge,Tegalsari,Rosé,Red,Moët & Chandon,Card,30,16754,502620,6/22/2017,11/16/2025
+593,Ariel Dengel,Stockholm,Sauvignon Blanc,Sparkling,Robert Mondavi Winery,Paypal,25,24046,601150,5/5/2019,2/28/2025
+594,Findley Lexa,Banyo,Rosé,Rosé,Veuve Clicquot,Paypal,43,34941,1502463,8/21/2019,8/17/2025
+595,Camile Cathenod,Ras al-Khaimah,Cabernet Sauvignon,White,Château Lafite Rothschild,GCash,38,27965,1062670,4/28/2016,5/5/2025
+596,Davie Seedhouse,Malinao,Riesling,Rosé,Catena Zapata,GCash,48,21569,1035312,11/22/2017,2/3/2025
+597,Melantha Hardison,Akhfennir,Champagne,Rosé,Barefoot,Card,43,7448,320264,9/27/2019,2/2/2026
+598,Millard Bennie,Sherpur,Rosé,Dessert,Veuve Clicquot,Cash,28,49497,1385916,6/30/2017,11/9/2025
+599,Dorolice Couvet,Napalitan,Champagne,Sparkling,Catena Zapata,Card,50,44556,2227800,5/26/2020,3/13/2025
+600,Rollie Keigher,Tarxien,Champagne,Sparkling,Penfolds,Paypal,29,19679,570691,8/14/2017,4/20/2026
+601,Allin Jewes,Licheng,Chardonnay,Rosé,Moët & Chandon,Cash,23,13677,314571,7/24/2018,9/18/2025
+602,Winne Beachamp,Holguín,Shiraz,White,Domaine de la Romanée-Conti,Cash,15,48790,731850,8/12/2015,3/29/2026
+603,Kiel Vallantine,Sumenep,Shiraz,Rosé,Barefoot,Paypal,13,18158,236054,3/25/2016,1/27/2025
+604,Chevalier Sandall,Los Pinos,Cabernet Sauvignon,Rosé,Moët & Chandon,Cash,27,32327,872829,12/15/2015,8/4/2025
+605,Ginnie Teager,Repnoye,Cabernet Sauvignon,Red,Château Lafite Rothschild,Card,15,42813,642195,4/6/2016,12/10/2025
+606,Hugues Francesco,Renko,Pinot Noir,Sparkling,Antinori,Paypal,29,6327,183483,7/26/2017,1/12/2026
+607,Imelda Martusewicz,Senada,Pinot Noir,Rosé,Barefoot,GCash,48,22605,1085040,2/4/2017,3/3/2025
+608,Antone Biasini,Tønsberg,Riesling,Dessert,Antinori,Card,39,12853,501267,9/26/2017,7/6/2025
+609,Boycie Vaggs,Tamorot,Pinot Noir,Sparkling,Barefoot,Cash,20,11698,233960,4/4/2019,3/22/2026
+610,Lia Dumini,Pīr jo Goth,Riesling,Rosé,Catena Zapata,Paypal,43,10036,431548,9/19/2017,3/16/2026
+611,Sidonnie Alibone,Triánta,Merlot,Sparkling,Penfolds,Card,35,18138,634830,12/2/2015,3/19/2026
+612,Lura Vale,Mucifal,Moscato,Red,Veuve Clicquot,Paypal,27,9094,245538,12/28/2015,7/10/2025
+613,Laurie Luckin,Obock,Pinot Noir,Red,Moët & Chandon,Card,24,25895,621480,10/29/2019,3/4/2025
+614,Chev Perrelli,Durham,Rosé,Sparkling,Domaine de la Romanée-Conti,Cash,8,5561,44488,9/6/2015,1/30/2025
+615,Ted Cohrs,Paris La Défense,Moscato,Sparkling,Catena Zapata,Paypal,49,19331,947219,2/12/2016,1/12/2025
+616,Minnnie Lippingwell,Wucheng,Pinot Noir,Rosé,Catena Zapata,GCash,45,38774,1744830,5/10/2016,4/7/2025
+617,Axe Fordy,Oskarshamn,Chardonnay,White,Robert Mondavi Winery,Card,29,7147,207263,9/29/2019,2/5/2025
+618,Collin MacGaughie,Oslo,Champagne,Dessert,Antinori,Paypal,3,19797,59391,10/24/2019,5/29/2025
+619,Eben Landor,Naples,Merlot,Dessert,Robert Mondavi Winery,Card,24,35348,848352,2/18/2019,9/3/2025
+620,Jazmin Scampion,Humaitá,Moscato,Dessert,Barefoot,Card,29,9479,274891,12/2/2016,4/26/2025
+621,Jami Jendrusch,Huangguan,Shiraz,Sparkling,Veuve Clicquot,Paypal,25,26807,670175,11/1/2016,1/30/2026
+622,Paton Caville,Cajazeiras,Champagne,Sparkling,Domaine de la Romanée-Conti,GCash,21,9864,207144,8/31/2015,3/3/2026
+623,Jephthah Rolles,Gouxaria,Pinot Noir,Dessert,Moët & Chandon,Cash,31,26130,810030,5/19/2018,7/17/2025
+624,Kimmie Venners,Basseterre,Rosé,White,Penfolds,Card,4,13464,53856,4/3/2020,3/24/2026
+625,Eda Marle,Charikar,Chardonnay,White,Château Lafite Rothschild,Paypal,44,19282,848408,1/7/2017,10/30/2025
+626,Wilma Armes,Merklín,Sauvignon Blanc,White,Domaine de la Romanée-Conti,Cash,39,35323,1377597,12/5/2017,5/20/2025
+627,Ivie Northeast,Labuhankananga,Riesling,Rosé,Barefoot,Card,39,31103,1213017,5/29/2018,1/17/2025
+628,Wain Lucien,Ekazhevo,Sauvignon Blanc,Dessert,Domaine de la Romanée-Conti,Paypal,11,20317,223487,8/28/2015,4/14/2025
+629,Lydia Jentle,Nangkaruka,Champagne,Rosé,Antinori,Cash,14,45134,631876,11/9/2019,7/24/2025
+630,Eduino Noriega,Salgado,Merlot,Dessert,Robert Mondavi Winery,Card,41,18645,764445,5/4/2019,6/28/2025
+631,Suzie Gobeau,Lavandeira,Riesling,Red,Catena Zapata,GCash,36,13829,497844,11/27/2017,4/16/2026
+632,Carroll Hackford,Wādī Raḩḩāl,Cabernet Sauvignon,White,Veuve Clicquot,Cash,5,40334,201670,10/1/2018,11/11/2025
+633,Eberto Joerning,Uummannaq,Rosé,Rosé,Moët & Chandon,Paypal,46,6522,300012,11/5/2019,5/18/2025
+634,Nancey Kochel,Tuanfeng,Sauvignon Blanc,White,Château Lafite Rothschild,GCash,49,10100,494900,5/9/2017,6/20/2025
+635,Magda Mahady,Singgit,Champagne,White,Barefoot,Card,30,28509,855270,1/15/2016,4/13/2026
+636,Chloe Landes,Casais,Moscato,Dessert,Catena Zapata,Card,18,7951,143118,11/11/2016,8/26/2025
+637,Hunt O'Hannen,Carapo,Chardonnay,Sparkling,Veuve Clicquot,Paypal,39,10883,424437,9/18/2015,4/28/2026
+638,Grant Hoyt,Sidomulyo Kulon,Merlot,Rosé,Catena Zapata,Card,31,9390,291090,10/18/2015,9/18/2025
+639,Sheffie Stooke,Posadas,Champagne,White,Barefoot,Paypal,26,30718,798668,3/14/2017,5/27/2025
+640,Cate Minchinton,Ustrzyki Dolne,Cabernet Sauvignon,Rosé,Moët & Chandon,Card,11,29298,322278,4/21/2018,3/2/2026
+641,Salvador Watkinson,Victoria Falls,Moscato,Dessert,Antinori,GCash,7,43776,306432,10/27/2016,4/6/2025
+642,Kerwin Tregale,Ketanggi,Shiraz,Sparkling,Moët & Chandon,GCash,18,7123,128214,10/4/2016,2/9/2025
+643,Noel MacFarland,San Juan de Manapiare,Shiraz,Red,Domaine de la Romanée-Conti,Paypal,6,5394,32364,3/24/2020,9/5/2025
+644,Kristian Duggary,Si Wilai,Chardonnay,Rosé,Moët & Chandon,Card,17,17418,296106,10/17/2019,2/16/2025
+645,Barry Shanley,Kafr Thulth,Moscato,Sparkling,Cloudy Bay,Cash,30,15383,461490,7/20/2016,4/20/2026
+646,Carleen Zupo,Salt Lake City,Rosé,Red,Cloudy Bay,Cash,9,12548,112932,3/24/2020,1/6/2026
+647,Hansiain Brennand,Pizarrete,Riesling,Rosé,Cloudy Bay,Paypal,17,14817,251889,4/1/2019,2/14/2025
+648,Fitzgerald MacRorie,Gobernador Ingeniero Valentín Virasoro,Shiraz,Dessert,Catena Zapata,GCash,32,32505,1040160,1/18/2017,1/3/2026
+649,Katalin Croux,Bella Unión,Riesling,Rosé,Château Lafite Rothschild,Paypal,27,8434,227718,9/27/2015,1/25/2026
+650,Lavinie Kalberer,Changyŏn,Champagne,Red,Catena Zapata,GCash,38,29028,1103064,8/22/2019,5/28/2025
+651,Jami Anthoney,Longxi,Pinot Noir,White,Robert Mondavi Winery,Card,50,38697,1934850,5/3/2018,10/12/2025
+652,Nicolai Swannick,Jinshan,Riesling,Dessert,Antinori,Card,7,6265,43855,11/10/2018,6/20/2025
+653,Dorris Marvell,Imaan,Shiraz,Rosé,Robert Mondavi Winery,Card,14,21351,298914,10/2/2019,1/7/2025
+654,Dewain Upwood,Nakhchivan,Merlot,White,Antinori,Cash,43,21495,924285,9/15/2018,12/26/2025
+655,Pattie MacPhee,El Alamo,Shiraz,Rosé,Moët & Chandon,Card,32,40924,1309568,8/19/2017,5/7/2025
+656,Dewitt Gipps,Klimovsk,Rosé,Red,Barefoot,Cash,47,16332,767604,9/23/2019,11/11/2025
+657,Darren Goldsworthy,Asunción,Rosé,White,Cloudy Bay,Card,32,22735,727520,11/4/2019,12/14/2025
+658,Curr Bamforth,Eybens,Riesling,White,Veuve Clicquot,GCash,26,30124,783224,12/9/2018,9/10/2025
+659,Darrel Brushneen,Idfu,Chardonnay,Red,Penfolds,Cash,35,26392,923720,8/31/2017,9/13/2025
+660,Jocelyn Maharry,Ottawa,Merlot,Rosé,Cloudy Bay,Cash,10,45834,458340,1/9/2018,1/16/2026
+661,Cynde Grono,Irupi,Sauvignon Blanc,Dessert,Barefoot,GCash,36,30834,1110024,11/23/2015,3/1/2026
+662,Donal Bromet,Sok Kwu Wan,Shiraz,Rosé,Catena Zapata,GCash,30,9922,297660,6/4/2018,4/30/2026
+663,Mercedes Kettoe,Comapa,Champagne,Dessert,Cloudy Bay,Cash,1,29750,29750,5/6/2019,10/18/2025
+664,Alix Lehr,Stari Kuty,Rosé,Dessert,Cloudy Bay,Cash,18,35770,643860,1/13/2019,8/12/2025
+665,Mamie Thomel,Spas-Klepiki,Pinot Noir,Sparkling,Penfolds,Cash,47,19660,924020,12/28/2016,6/1/2025
+666,Johannes Mulder,Saint John’s,Rosé,Red,Veuve Clicquot,Paypal,27,15615,421605,12/16/2016,1/30/2025
+667,Kriste Haggleton,Spodnja Hajdina,Rosé,Rosé,Veuve Clicquot,Card,34,29296,996064,2/2/2019,9/21/2025
+668,Wayland Vischi,Xilinji,Riesling,Dessert,Veuve Clicquot,Cash,32,27688,886016,10/30/2017,2/27/2025
+669,Carmine Kitman,Papelón,Rosé,Dessert,Château Lafite Rothschild,GCash,29,29406,852774,12/3/2019,11/23/2025
+670,Tiff Trask,Torbat-e Jām,Moscato,White,Moët & Chandon,Cash,16,18646,298336,8/9/2015,4/15/2026
+671,Bradney Bemand,Qiubin,Rosé,Rosé,Veuve Clicquot,Card,32,42142,1348544,7/27/2019,12/20/2025
+672,Donella Keyes,Rashaant,Riesling,White,Cloudy Bay,GCash,16,11824,189184,1/26/2019,6/30/2025
+673,Mathias Marquet,Viljoenskroon,Chardonnay,Dessert,Domaine de la Romanée-Conti,Paypal,5,24570,122850,12/23/2016,11/21/2025
+674,Christabella de Cullip,Baranowo,Merlot,White,Veuve Clicquot,GCash,26,28236,734136,5/3/2018,4/23/2025
+675,Gardy Bernat,Insiza,Shiraz,Dessert,Robert Mondavi Winery,Card,30,42286,1268580,8/9/2019,6/25/2025
+676,Mauricio Brightie,Talibura,Riesling,Red,Château Lafite Rothschild,GCash,18,42248,760464,3/19/2016,1/6/2025
+677,Findlay Gumme,Adelaide Mail Centre,Merlot,Dessert,Catena Zapata,Cash,34,12805,435370,5/28/2019,10/18/2025
+678,Olivero Dubery,San Juan,Chardonnay,Red,Château Lafite Rothschild,GCash,45,35117,1580265,6/24/2018,3/7/2025
+679,Rennie Swales,Zhabagly,Shiraz,Rosé,Robert Mondavi Winery,Paypal,17,44263,752471,2/23/2017,6/4/2025
+680,Gray Norvill,Ruzhany,Chardonnay,Rosé,Veuve Clicquot,GCash,18,13749,247482,10/9/2019,3/7/2025
+681,Lilli Gaughan,Dizangué,Sauvignon Blanc,Red,Cloudy Bay,GCash,49,25416,1245384,10/2/2016,4/3/2025
+682,Prudence Canadine,Markivka,Riesling,Sparkling,Catena Zapata,Paypal,6,24147,144882,3/12/2020,6/29/2025
+683,Bartel Lahrs,Kangar,Rosé,Red,Cloudy Bay,Paypal,20,27242,544840,4/8/2017,10/26/2025
+684,Mason Bartolic,Tiraspol,Chardonnay,Sparkling,Veuve Clicquot,Paypal,16,15907,254512,7/27/2018,5/10/2025
+685,Malinde Ransom,Little Baguio,Sauvignon Blanc,Rosé,Catena Zapata,GCash,28,9255,259140,7/5/2019,7/25/2025
+686,Ashleigh Povele,Skawica,Riesling,White,Barefoot,GCash,32,23551,753632,10/31/2017,8/26/2025
+687,Kristine Shrubsall,Lankaran,Moscato,Sparkling,Château Lafite Rothschild,Cash,49,29836,1461964,12/28/2018,11/19/2025
+688,Gleda Borsnall,Hongling,Chardonnay,Red,Catena Zapata,Cash,31,32204,998324,8/13/2015,10/17/2025
+689,Stanly Frape,Mirontsi,Moscato,Sparkling,Cloudy Bay,Paypal,7,16463,115241,2/26/2019,6/2/2025
+690,Nathalia Cloute,Quezon,Cabernet Sauvignon,Dessert,Catena Zapata,Paypal,13,12532,162916,3/11/2019,3/22/2025
+691,Jenna Gaunson,Borgholm,Champagne,White,Château Lafite Rothschild,Cash,14,26017,364238,11/23/2015,1/10/2026
+692,Constanta Brader,Lexington,Riesling,Sparkling,Robert Mondavi Winery,GCash,22,8613,189486,2/2/2017,12/27/2025
+693,Nathan Bathersby,São José,Rosé,Sparkling,Cloudy Bay,Cash,20,39831,796620,12/4/2015,12/9/2025
+694,Niles Slaughter,L'Assomption,Moscato,Dessert,Château Lafite Rothschild,Paypal,37,34098,1261626,6/15/2018,3/8/2025
+695,Gardy Lapslie,Villejuif,Merlot,Red,Domaine de la Romanée-Conti,Cash,18,48022,864396,2/3/2019,11/23/2025
+696,Kandace Rime,San Nicolas,Merlot,White,Robert Mondavi Winery,Paypal,27,22176,598752,2/13/2017,10/5/2025
+697,Audre Polding,Novozavedennoye,Riesling,Dessert,Barefoot,Paypal,28,31068,869904,11/11/2015,12/16/2025
+698,Theo Whittleton,Al Qamşīyah,Riesling,Dessert,Barefoot,Paypal,12,31436,377232,4/19/2019,1/27/2025
+699,Jarrod Eller,Oslo,Shiraz,Rosé,Moët & Chandon,GCash,36,39281,1414116,8/22/2015,2/10/2026
+700,Erinna Phipson,Fengjiang,Pinot Noir,Red,Moët & Chandon,Card,50,27364,1368200,3/6/2020,7/10/2025
+701,Diana Lafferty,Nizhniy Dzhengutay,Merlot,Rosé,Château Lafite Rothschild,Card,1,35718,35718,9/15/2018,5/24/2025
+702,Mahala Cypler,Jiangbei,Riesling,Dessert,Catena Zapata,GCash,42,44972,1888824,7/13/2019,6/14/2025
+703,Darsey Caudle,Yanglin,Moscato,White,Domaine de la Romanée-Conti,Cash,45,39439,1774755,1/26/2018,9/17/2025
+704,Meridel Parks,Shuanggang,Champagne,Rosé,Château Lafite Rothschild,Cash,43,31752,1365336,2/4/2020,2/8/2025
+705,Nat Ferne,Breda,Merlot,Red,Château Lafite Rothschild,Card,45,49902,2245590,7/18/2018,1/6/2025
+706,Herbie Fahrenbach,Jinyuan,Rosé,White,Cloudy Bay,Card,9,44723,402507,8/24/2018,2/19/2025
+707,Selby O'Loghlen,Huanggang,Chardonnay,Dessert,Moët & Chandon,Card,31,29740,921940,8/31/2018,2/15/2026
+708,Gregorio Cancott,Kukulu,Merlot,Red,Antinori,Card,29,25498,739442,5/19/2018,1/19/2026
+709,Giacobo McFayden,Shouzhan,Chardonnay,White,Veuve Clicquot,Cash,45,12275,552375,6/10/2017,9/6/2025
+710,Luci Rude,Al Fukhkhārī,Shiraz,Dessert,Cloudy Bay,GCash,13,33291,432783,2/17/2020,2/9/2026
+711,Lanita Bladesmith,Lhokkruet,Merlot,Red,Veuve Clicquot,Card,32,47147,1508704,2/27/2019,5/23/2025
+712,Klarrisa Braban,Markópoulo,Rosé,White,Veuve Clicquot,Card,15,48063,720945,6/13/2017,9/14/2025
+713,Antoine Chasles,Genova,Riesling,Rosé,Barefoot,GCash,35,15178,531230,6/19/2017,2/6/2025
+714,Magdalen Whitbread,Azul,Moscato,Sparkling,Barefoot,Card,46,8450,388700,11/2/2016,3/26/2025
+715,Ketty Lafaye,Yufrus,Chardonnay,Sparkling,Château Lafite Rothschild,Card,50,31008,1550400,8/24/2015,3/12/2026
+716,Aubree Gommery,Smolyan,Cabernet Sauvignon,Rosé,Robert Mondavi Winery,Paypal,14,36580,512120,8/23/2018,2/27/2025
+717,Quinlan Jollands,Putrajaya,Champagne,Red,Robert Mondavi Winery,GCash,40,23728,949120,8/22/2017,2/8/2025
+718,Lyn Thorpe,Armentières,Rosé,Red,Catena Zapata,Card,5,34154,170770,5/1/2016,7/24/2025
+719,Ana Sidry,Yubilyeyny,Shiraz,White,Cloudy Bay,Card,3,45933,137799,10/6/2017,5/24/2025
+720,Lemmie Handmore,Xingzhen,Merlot,White,Domaine de la Romanée-Conti,Paypal,28,33073,926044,11/6/2019,2/13/2026
+721,Violet Pixton,Liuche,Moscato,Sparkling,Penfolds,GCash,8,5456,43648,2/7/2020,8/29/2025
+722,Ileane Hedley,Laval,Rosé,Sparkling,Veuve Clicquot,GCash,42,19558,821436,10/1/2018,7/14/2025
+723,Osbourne Quare,Muleba,Chardonnay,White,Penfolds,Cash,21,20274,425754,4/23/2016,2/4/2025
+724,Trisha Deam,Tutut,Chardonnay,Red,Penfolds,Paypal,1,32501,32501,1/27/2019,9/19/2025
+725,Nollie Fleming,Huancheng,Sauvignon Blanc,Sparkling,Cloudy Bay,GCash,31,5264,163184,8/15/2017,2/3/2025
+726,Joline Chasemoore,Piątnica,Pinot Noir,Dessert,Moët & Chandon,GCash,28,33893,949004,12/23/2019,5/1/2025
+727,Caitlin Durbann,Tirat Karmel,Chardonnay,Rosé,Barefoot,GCash,44,9998,439912,1/15/2018,4/24/2026
+728,Isidora Rontsch,Blainville,Rosé,Red,Cloudy Bay,GCash,28,21966,615048,1/13/2016,1/31/2026
+729,Ethelind Gouinlock,Aksu,Sauvignon Blanc,Rosé,Robert Mondavi Winery,Cash,20,23543,470860,5/1/2019,4/8/2026
+730,Fee Tomankiewicz,Toledo,Sauvignon Blanc,White,Moët & Chandon,Cash,32,30919,989408,1/12/2016,1/16/2026
+731,Patrica St. Hill,Leppävirta,Cabernet Sauvignon,Sparkling,Catena Zapata,Paypal,21,20085,421785,6/17/2017,5/12/2025
+732,Briney Hoffner,Knoxville,Champagne,White,Château Lafite Rothschild,Cash,46,11925,548550,8/25/2018,8/29/2025
+733,Clyve McKnish,Milaor,Cabernet Sauvignon,White,Domaine de la Romanée-Conti,Cash,2,5524,11048,2/18/2016,1/9/2026
+734,Jarrad Lievesley,Hetai,Pinot Noir,White,Cloudy Bay,Cash,37,8371,309727,10/9/2015,7/11/2025
+735,Alleyn Mapletoft,Perugia,Shiraz,Sparkling,Cloudy Bay,Cash,22,21170,465740,6/5/2017,2/21/2025
+736,Sibella Kupec,Kizil,Rosé,Dessert,Catena Zapata,Cash,31,19210,595510,2/8/2019,3/11/2025
+737,Orland Annable,Radocza,Champagne,Dessert,Domaine de la Romanée-Conti,Cash,15,38370,575550,9/21/2016,4/20/2025
+738,Pietrek Elner,Pallasovka,Pinot Noir,Red,Château Lafite Rothschild,GCash,21,35004,735084,1/19/2017,1/20/2025
+739,Aleda Sidon,Changyuan,Champagne,Red,Catena Zapata,Card,23,18537,426351,4/25/2016,5/15/2025
+740,Rowen Gallyhaock,Guandu,Merlot,Dessert,Barefoot,Paypal,19,23032,437608,4/26/2020,7/30/2025
+741,Persis Athridge,Issia,Merlot,Rosé,Barefoot,Card,34,34156,1161304,5/20/2019,5/3/2026
+742,Maressa Espine,Mombok,Champagne,Dessert,Cloudy Bay,Paypal,26,27109,704834,1/12/2019,5/8/2025
+743,Fleurette Harwick,Phúc Thọ,Merlot,Rosé,Château Lafite Rothschild,Card,29,24939,723231,11/21/2016,3/26/2025
+744,Humberto Casero,Paraíso,Shiraz,Red,Moët & Chandon,Card,50,46299,2314950,11/12/2017,6/12/2025
+745,Phebe Ribchester,Hongshi,Chardonnay,Rosé,Domaine de la Romanée-Conti,Card,48,9284,445632,10/21/2017,1/15/2026
+746,Wendi Hungerford,Figueira dos Cavaleiros,Riesling,Sparkling,Domaine de la Romanée-Conti,Card,33,42432,1400256,12/22/2017,6/28/2025
+747,Kittie Assante,Pizarrete,Sauvignon Blanc,White,Veuve Clicquot,Card,12,29544,354528,12/11/2015,4/1/2026
+748,Myrle Glozman,Kasli,Shiraz,Sparkling,Veuve Clicquot,Paypal,15,20676,310140,10/30/2018,1/19/2025
+749,Cord Whittall,Wanglinkou,Pinot Noir,White,Robert Mondavi Winery,Card,32,28142,900544,6/4/2018,3/24/2025
+750,Kermie Gromley,Shawan,Champagne,Sparkling,Cloudy Bay,Card,10,35062,350620,1/27/2018,7/23/2025
+751,Jabez Oby,Kengkou,Sauvignon Blanc,White,Château Lafite Rothschild,Card,25,22424,560600,11/10/2019,1/24/2025
+752,Hughie Dowyer,Dzyarzhynsk,Champagne,Rosé,Cloudy Bay,GCash,18,39368,708624,2/25/2020,5/26/2025
+753,Anett Hegges,Mnichovo Hradiště,Moscato,Red,Moët & Chandon,Paypal,1,12564,12564,1/1/2018,12/29/2025
+754,Esme Couldwell,Fenglai,Pinot Noir,Red,Moët & Chandon,Cash,23,49635,1141605,8/8/2019,1/7/2025
+755,Ber Whenman,Rawa Satu,Merlot,Red,Robert Mondavi Winery,Paypal,24,18884,453216,12/12/2018,2/5/2026
+756,Estrella Slainey,Alqueva,Cabernet Sauvignon,Rosé,Catena Zapata,Card,13,49187,639431,3/28/2018,4/14/2026
+757,Joya Treppas,Yangzhuang,Rosé,Rosé,Domaine de la Romanée-Conti,Card,42,39573,1662066,9/9/2016,1/10/2025
+758,Wylma Dowdle,Mokil,Riesling,Red,Château Lafite Rothschild,Cash,46,23587,1085002,6/14/2016,3/19/2026
+759,Sarena Petruszka,Lochovice,Pinot Noir,Sparkling,Catena Zapata,Cash,2,40795,81590,2/1/2017,12/1/2025
+760,Yoko Kuhnert,Xindian,Sauvignon Blanc,Rosé,Cloudy Bay,Cash,49,15943,781207,7/6/2019,3/23/2026
+761,Meridith O' Dornan,Parung,Sauvignon Blanc,White,Veuve Clicquot,GCash,22,10779,237138,3/20/2020,5/5/2025
+762,Judon Daveley,Sławoborze,Riesling,Rosé,Domaine de la Romanée-Conti,Card,35,36066,1262310,1/4/2020,2/27/2026
+763,Gayla Boyford,Gunem,Pinot Noir,Sparkling,Robert Mondavi Winery,Paypal,15,19019,285285,9/11/2016,10/6/2025
+764,Urbanus Abrahmson,Casal das Figueiras,Champagne,Dessert,Veuve Clicquot,Cash,9,26275,236475,10/28/2018,7/7/2025
+765,Bartolemo Cromleholme,Sydney South,Rosé,White,Barefoot,Card,45,37057,1667565,1/18/2020,5/30/2025
+766,Gilli Chinnock,Kafr Dān,Sauvignon Blanc,Dessert,Catena Zapata,Paypal,28,38578,1080184,3/1/2016,3/19/2026
+767,Celle Coultard,Tonekābon,Merlot,White,Moët & Chandon,GCash,31,20997,650907,4/27/2017,8/4/2025
+768,Judith Annon,Mazha,Chardonnay,Dessert,Cloudy Bay,GCash,18,36967,665406,10/22/2015,7/7/2025
+769,Janella Forst,Tailing,Moscato,White,Antinori,GCash,2,6465,12930,10/17/2018,3/19/2025
+770,Yehudi Jackson,Pasararba,Sauvignon Blanc,Red,Robert Mondavi Winery,GCash,33,37426,1235058,1/22/2016,4/19/2026
+771,Geno MacDougall,Xylaganí,Pinot Noir,Rosé,Moët & Chandon,Paypal,42,30026,1261092,4/16/2019,4/16/2026
+772,Lewes Whaley,Rumbek,Champagne,Dessert,Cloudy Bay,Paypal,20,41732,834640,2/28/2019,1/18/2026
+773,Sherm Sponton,Rayevskiy,Moscato,Dessert,Catena Zapata,Paypal,15,11512,172680,9/14/2019,3/13/2025
+774,Redd Garaway,Chunoyar,Moscato,Red,Domaine de la Romanée-Conti,GCash,37,48319,1787803,8/17/2019,2/1/2026
+775,Maribel Noddles,Fakaifou Village,Shiraz,White,Penfolds,Card,11,14491,159401,11/18/2015,8/16/2025
+776,Cly Peatt,Delmas,Shiraz,Dessert,Moët & Chandon,Paypal,19,20754,394326,12/12/2015,6/13/2025
+777,Heinrick Driscoll,Penhold,Shiraz,Red,Antinori,Paypal,34,8500,289000,2/28/2017,4/30/2025
+778,Ailene Kindleysides,Tucson,Pinot Noir,Sparkling,Robert Mondavi Winery,Card,25,12167,304175,2/3/2016,11/24/2025
+779,Ginny Brunt,Whitchurch,Champagne,Dessert,Barefoot,Paypal,32,23968,766976,5/10/2020,1/20/2025
+780,Giordano Neilands,Neuilly-sur-Seine,Cabernet Sauvignon,Dessert,Catena Zapata,Cash,42,17499,734958,5/31/2019,11/29/2025
+781,Delcina Gammett,Caotang,Riesling,Red,Robert Mondavi Winery,Card,7,22650,158550,7/31/2018,1/27/2026
+782,Man Skae,Mathambgwane,Chardonnay,Red,Robert Mondavi Winery,GCash,22,15976,351472,4/22/2017,8/18/2025
+783,Devonna Batrick,Banjar Sandinggianyar,Cabernet Sauvignon,Dessert,Catena Zapata,Cash,14,43890,614460,5/7/2016,3/9/2025
+784,Reuben Postin,Zarechnyy,Riesling,Rosé,Château Lafite Rothschild,Cash,36,14554,523944,6/22/2018,3/29/2025
+785,Lennard Ruzek,Colorado Springs,Rosé,White,Cloudy Bay,Paypal,26,20509,533234,10/23/2019,9/23/2025
+786,Larissa Van Der Hoog,Kornyn,Champagne,Sparkling,Château Lafite Rothschild,Card,24,32672,784128,12/1/2018,9/11/2025
+787,Hyatt Paterson,Buinsk,Cabernet Sauvignon,White,Antinori,GCash,27,36267,979209,11/29/2019,5/23/2025
+788,Milli Sanderson,Chartres,Rosé,Dessert,Robert Mondavi Winery,Card,18,14758,265644,10/22/2018,12/14/2025
+789,Jania Kyne,Dolsk,Shiraz,Red,Robert Mondavi Winery,Paypal,28,49570,1387960,6/4/2017,4/25/2026
+790,Hastie Ravenscraft,Huaqiao,Sauvignon Blanc,White,Château Lafite Rothschild,GCash,23,5886,135378,5/22/2018,9/6/2025
+791,Genny Bartoszek,Tongda,Merlot,White,Antinori,Paypal,6,6333,37998,1/7/2017,3/14/2025
+792,Desirae Humbey,Louta,Shiraz,Red,Domaine de la Romanée-Conti,Cash,7,39016,273112,1/11/2019,3/19/2025
+793,Jarid Acton,Kardzhin,Riesling,Rosé,Robert Mondavi Winery,Card,41,15405,631605,4/27/2017,1/28/2026
+794,Minetta Hawtin,Shucheng Chengguanzhen,Shiraz,White,Robert Mondavi Winery,Cash,29,13318,386222,8/17/2019,3/7/2025
+795,Ollie Govett,Niono,Pinot Noir,White,Catena Zapata,Paypal,24,19710,473040,2/4/2016,7/27/2025
+796,Alex Nock,Jaguaruana,Shiraz,Red,Penfolds,Cash,32,16330,522560,11/24/2018,12/15/2025
+797,Cahra Aubray,Malinaw,Shiraz,Dessert,Catena Zapata,Paypal,41,45804,1877964,8/23/2016,12/28/2025
+798,Noni Gooddie,Fécamp,Cabernet Sauvignon,Red,Barefoot,Cash,7,32102,224714,1/7/2018,3/12/2025
+799,Britney Critchlow,Talayan,Chardonnay,Red,Robert Mondavi Winery,GCash,36,12151,437436,8/22/2019,1/15/2026
+800,Mabel Jest,Amaigbo,Riesling,Dessert,Veuve Clicquot,Paypal,50,46723,2336150,12/28/2019,1/18/2025
+801,Leann Murrell,Xinheng,Champagne,Sparkling,Veuve Clicquot,Card,11,32162,353782,12/12/2015,10/12/2025
+802,Petr Farey,Sukošan,Chardonnay,White,Barefoot,GCash,26,16983,441558,7/30/2016,7/11/2025
+803,Cordell Flanders,Rychvald,Sauvignon Blanc,Sparkling,Catena Zapata,GCash,36,20426,735336,8/18/2016,10/5/2025
+804,Oralla Cockcroft,Xindong,Merlot,White,Robert Mondavi Winery,Card,4,10574,42296,10/28/2019,5/3/2026
+805,Corbet Brinklow,Empedrado,Rosé,Sparkling,Château Lafite Rothschild,Paypal,5,40906,204530,6/11/2019,7/6/2025
+806,Oren Tillerton,Chirongui,Rosé,Dessert,Domaine de la Romanée-Conti,Cash,18,6368,114624,10/5/2015,3/30/2026
+807,Liza Molohan,‘Amd,Pinot Noir,White,Penfolds,Cash,27,14066,379782,9/19/2016,4/3/2025
+808,Denise Gaul,Hetou,Pinot Noir,Dessert,Domaine de la Romanée-Conti,Card,15,11900,178500,12/27/2017,7/15/2025
+809,Arin Tolfrey,Woshui,Riesling,Sparkling,Robert Mondavi Winery,Cash,38,16127,612826,4/24/2020,11/11/2025
+810,Adrian Rowlstone,Xiangquan,Champagne,Sparkling,Veuve Clicquot,Card,24,35704,856896,1/29/2020,9/8/2025
+811,Shannah Cotte,Hekou,Moscato,Rosé,Robert Mondavi Winery,Paypal,29,21385,620165,8/13/2017,3/26/2026
+812,Gordie Budibent,Campinas,Merlot,Rosé,Domaine de la Romanée-Conti,Card,14,39210,548940,11/28/2016,6/22/2025
+813,Elfreda Feak,Ikang,Sauvignon Blanc,Sparkling,Domaine de la Romanée-Conti,Cash,18,20372,366696,7/2/2016,4/11/2025
+814,Harri Boast,Hidalgo,Merlot,Dessert,Moët & Chandon,Cash,14,12417,173838,9/1/2016,2/10/2025
+815,Jon Kach,Lukulu,Shiraz,Sparkling,Domaine de la Romanée-Conti,Paypal,13,12076,156988,1/16/2018,3/17/2026
+816,Olivero Dakhno,Shahezi,Moscato,Dessert,Domaine de la Romanée-Conti,GCash,40,45981,1839240,4/13/2019,9/23/2025
+817,Nehemiah Gotter,Zwierzyniec,Champagne,Dessert,Robert Mondavi Winery,GCash,27,32260,871020,8/21/2015,9/20/2025
+818,Jamima Giorgini,Rosario,Pinot Noir,Dessert,Penfolds,Paypal,46,35198,1619108,7/18/2017,10/4/2025
+819,Clarita Darrington,Bāzārak,Sauvignon Blanc,Dessert,Domaine de la Romanée-Conti,Paypal,24,36608,878592,5/12/2017,3/29/2025
+820,Fredrick Le - Count,Dinājpur,Cabernet Sauvignon,Dessert,Catena Zapata,Cash,21,31030,651630,8/9/2015,10/13/2025
+821,Edie Reeds,Rumboci,Rosé,Sparkling,Catena Zapata,Card,21,13379,280959,4/14/2019,1/21/2025
+822,Gipsy Johns,Raman,Sauvignon Blanc,White,Veuve Clicquot,Card,13,18381,238953,3/29/2017,2/1/2025
+823,Janene Bonniface,Valerianovsk,Sauvignon Blanc,Sparkling,Robert Mondavi Winery,Card,30,37578,1127340,6/30/2019,3/7/2025
+824,Sammie Clewlowe,Komga,Merlot,Sparkling,Château Lafite Rothschild,Cash,7,18582,130074,6/9/2016,2/25/2025
+825,Randie Stratten,Chunhua,Riesling,White,Barefoot,Paypal,45,34470,1551150,11/3/2015,11/13/2025
+826,Ayn Shrimptone,Huaguoshan,Riesling,Rosé,Catena Zapata,Paypal,24,30436,730464,2/6/2020,10/18/2025
+827,Trish Peppin,Sunagawa,Champagne,Rosé,Antinori,Card,49,36644,1795556,12/18/2017,3/11/2025
+828,Lura Partner,Blois,Champagne,Dessert,Moët & Chandon,Card,11,48456,533016,11/27/2015,6/13/2025
+829,Trista Matz,Shanyang,Pinot Noir,Dessert,Moët & Chandon,Paypal,37,6731,249047,12/9/2015,8/3/2025
+830,Janella Charrier,Svecha,Pinot Noir,White,Veuve Clicquot,Paypal,43,26906,1156958,10/19/2015,1/4/2026
+831,Catrina Kendell,Patiya,Merlot,Dessert,Penfolds,Card,27,17350,468450,10/22/2019,7/29/2025
+832,Arline Sumshon,Buriti Bravo,Pinot Noir,Dessert,Antinori,Card,4,35334,141336,6/8/2016,6/23/2025
+833,Petunia Hodinton,Kousséri,Shiraz,Red,Robert Mondavi Winery,Paypal,43,49466,2127038,9/26/2017,1/16/2026
+834,Consuelo Colvie,Batagay-Alyta,Champagne,Rosé,Catena Zapata,GCash,20,22131,442620,3/10/2019,1/2/2025
+835,Jorrie Gloster,Velizh,Rosé,Dessert,Penfolds,GCash,40,37910,1516400,5/7/2017,1/10/2026
+836,Whitaker Cauthra,Nungwi,Chardonnay,Red,Barefoot,Card,48,45568,2187264,12/2/2019,3/24/2026
+837,Greta Diprose,Conception Bay South,Pinot Noir,Dessert,Moët & Chandon,GCash,49,32181,1576869,8/14/2017,1/31/2025
+838,Earvin Northidge,Río Guayabal de Yateras,Sauvignon Blanc,White,Antinori,Card,9,38862,349758,7/22/2018,12/4/2025
+839,Ana Drury,Johogunung,Pinot Noir,Rosé,Château Lafite Rothschild,GCash,19,36916,701404,8/28/2017,8/27/2025
+840,Orville Matthisson,Iznoski,Shiraz,Dessert,Veuve Clicquot,GCash,12,18053,216636,4/20/2020,6/5/2025
+841,Courtnay Bottby,Tintina,Riesling,Sparkling,Cloudy Bay,Cash,50,17561,878050,12/18/2016,1/6/2025
+842,Tally Betts,Jijiazhuang,Riesling,Rosé,Catena Zapata,Paypal,17,7794,132498,9/17/2015,11/17/2025
+843,Marris Byrom,Mahalapye,Sauvignon Blanc,Red,Moët & Chandon,Cash,49,27173,1331477,9/2/2016,3/11/2025
+844,Georgianna Bawle,Dallas,Moscato,Sparkling,Catena Zapata,Paypal,40,46919,1876760,12/6/2018,9/11/2025
+845,Tomaso Whylie,Gryfów Śląski,Moscato,Red,Domaine de la Romanée-Conti,Card,21,45532,956172,4/24/2018,8/3/2025
+846,Hazel Cowl,Pandan Niog,Sauvignon Blanc,White,Veuve Clicquot,Cash,33,8764,289212,5/12/2017,9/4/2025
+847,Jonas Coling,Opaka,Merlot,Red,Barefoot,Card,50,34173,1708650,11/19/2019,4/25/2026
+848,Quintana Thomson,Itō,Moscato,Dessert,Barefoot,GCash,23,47290,1087670,7/20/2017,6/27/2025
+849,Marena Gyorgy,Jepat Kidul,Pinot Noir,Sparkling,Penfolds,Card,11,25885,284735,7/20/2017,11/26/2025
+850,Laurie Ghidoli,Pionerskiy,Riesling,Rosé,Catena Zapata,GCash,42,6459,271278,3/12/2019,8/4/2025
+851,Stu Ferby,Xike,Chardonnay,White,Catena Zapata,Card,31,29000,899000,2/20/2017,10/2/2025
+852,Bill ducarme,Rouyuan,Rosé,Dessert,Barefoot,GCash,27,42172,1138644,5/12/2020,3/25/2026
+853,Nettle Rugge,Bendo,Merlot,Red,Cloudy Bay,Paypal,35,22654,792890,5/13/2016,1/20/2025
+854,Dionisio Wilsee,Ar Riqqah,Merlot,Dessert,Domaine de la Romanée-Conti,Paypal,13,6034,78442,1/4/2018,1/6/2026
+855,Mead Feifer,Jatinagara,Cabernet Sauvignon,Rosé,Cloudy Bay,GCash,30,15556,466680,1/19/2018,2/10/2025
+856,Emiline Gibbons,Lohayong,Shiraz,Red,Robert Mondavi Winery,Paypal,20,39007,780140,12/17/2019,10/20/2025
+857,Vallie Vanyukhin,Nzeto,Chardonnay,White,Veuve Clicquot,Cash,39,8763,341757,1/3/2016,9/6/2025
+858,Andris Edginton,El Colorado,Chardonnay,Red,Domaine de la Romanée-Conti,Cash,27,44489,1201203,9/1/2019,2/12/2025
+859,Bevvy Ronca,Santa Bárbara de Padrões,Cabernet Sauvignon,Dessert,Château Lafite Rothschild,Cash,48,31531,1513488,11/26/2017,6/16/2025
+860,Anabelle Chrispin,Ngembul,Shiraz,Red,Antinori,GCash,43,13489,580027,1/12/2018,3/2/2025
+861,Hamil Paulat,Nawu,Rosé,White,Château Lafite Rothschild,GCash,44,24758,1089352,10/10/2018,3/6/2025
+862,Pren Iacovielli,Lyambir’,Pinot Noir,Sparkling,Barefoot,Paypal,17,42899,729283,4/6/2017,3/22/2025
+863,Abrahan Hartshorne,Kiffa,Rosé,Dessert,Moët & Chandon,GCash,41,40003,1640123,4/26/2020,6/26/2025
+864,Griff Gebuhr,Kazaure,Chardonnay,Red,Cloudy Bay,Paypal,8,17214,137712,10/5/2018,1/5/2025
+865,Wendi Wiltshaw,Sioux City,Moscato,Red,Robert Mondavi Winery,Cash,18,49955,899190,9/6/2018,3/26/2026
+866,Kevon Wainwright,Shezë,Rosé,White,Robert Mondavi Winery,GCash,38,28581,1086078,3/9/2020,1/12/2025
+867,Melody Janzen,Sindangjawa,Rosé,Red,Antinori,Cash,35,6896,241360,1/31/2018,7/28/2025
+868,Miner DeSousa,San Antonio,Pinot Noir,Dessert,Château Lafite Rothschild,Paypal,40,24137,965480,5/28/2019,3/17/2026
+869,Dinah Pottery,Dřevohostice,Merlot,Rosé,Penfolds,Cash,50,46745,2337250,8/3/2016,10/30/2025
+870,Astrid Fields,Vom,Shiraz,Red,Catena Zapata,GCash,21,29811,626031,12/29/2018,3/26/2025
+871,Inge Boorn,Tonoshō,Riesling,Dessert,Penfolds,Cash,40,33067,1322680,1/23/2019,12/7/2025
+872,Nancie Kepp,Point Hill,Sauvignon Blanc,Sparkling,Cloudy Bay,GCash,17,41300,702100,6/26/2019,2/19/2025
+873,Nara Spyvye,Ogōri-shimogō,Shiraz,White,Veuve Clicquot,Card,19,7692,146148,2/20/2020,2/11/2025
+874,Marcel Jennings,Mancilang,Champagne,Sparkling,Barefoot,GCash,49,10784,528416,12/3/2016,11/16/2025
+875,Jo-anne Prester,Oujda,Merlot,White,Domaine de la Romanée-Conti,Cash,43,44333,1906319,7/16/2018,10/6/2025
+876,Elianore Giacomoni,Vänersborg,Cabernet Sauvignon,White,Domaine de la Romanée-Conti,Paypal,30,21770,653100,10/22/2018,11/24/2025
+877,Conny Dishman,Achiras,Pinot Noir,White,Penfolds,Cash,12,40033,480396,6/27/2019,2/21/2025
+878,Aldridge McCloid,Da’anshan,Chardonnay,Rosé,Penfolds,Card,42,43402,1822884,10/10/2018,2/21/2026
+879,Gerda Hawkyens,Maesan,Merlot,Rosé,Barefoot,Card,39,44238,1725282,1/13/2020,7/10/2025
+880,Dall Mulcock,Hebu,Pinot Noir,Red,Château Lafite Rothschild,Paypal,31,48660,1508460,12/9/2017,10/20/2025
+881,Ingra Viccary,Mairana,Moscato,White,Moët & Chandon,Paypal,28,31948,894544,2/12/2019,11/8/2025
+882,Merrel Wharin,Shaxi,Rosé,White,Catena Zapata,Paypal,18,15788,284184,5/26/2016,7/21/2025
+883,Rhys Tschierse,Doruchów,Merlot,Red,Moët & Chandon,Card,16,32102,513632,12/7/2017,3/3/2025
+884,Callie Huller,Klippan,Sauvignon Blanc,Rosé,Château Lafite Rothschild,Card,12,35124,421488,5/29/2017,2/4/2026
+885,Darrelle Minshull,Usatove,Sauvignon Blanc,Sparkling,Domaine de la Romanée-Conti,Card,14,25391,355474,10/7/2017,4/6/2025
+886,Enid Colhoun,Eschweiler,Pinot Noir,Sparkling,Veuve Clicquot,GCash,41,49304,2021464,9/7/2016,5/11/2025
+887,Grover Picton,Kokofata,Chardonnay,White,Moët & Chandon,Card,46,29509,1357414,2/7/2017,4/10/2026
+888,Lynn Keywood,Mehtar Lām,Champagne,Dessert,Barefoot,Cash,23,37617,865191,1/5/2017,1/27/2026
+889,Danit Ransbury,Maţāy,Shiraz,Rosé,Domaine de la Romanée-Conti,Card,32,22917,733344,9/26/2018,1/14/2026
+890,Zorina Haysey,Chaoyangdong,Chardonnay,White,Robert Mondavi Winery,Cash,10,38065,380650,3/30/2017,2/24/2025
+891,Vasily Thrush,Ambatolampy,Champagne,Dessert,Antinori,Paypal,1,37394,37394,4/30/2016,12/14/2025
+892,Barth Tredger,Guleluke,Merlot,Dessert,Moët & Chandon,Cash,49,43862,2149238,5/6/2016,1/13/2026
+893,Trevor Foxworthy,May Pen,Cabernet Sauvignon,Sparkling,Veuve Clicquot,Cash,40,12274,490960,8/25/2017,11/12/2025
+894,Electra Pilch,Bongor,Chardonnay,White,Veuve Clicquot,Cash,30,29737,892110,2/22/2016,1/9/2025
+895,Dannie Brendish,Shuozhou,Riesling,Rosé,Moët & Chandon,Card,45,22554,1014930,10/28/2019,4/16/2026
+896,Mirna Elder,Wufeng,Champagne,Rosé,Moët & Chandon,Cash,7,7840,54880,1/20/2017,5/7/2026
+897,Carly Rawlins,Ngawen,Champagne,White,Antinori,Cash,45,41218,1854810,7/22/2017,12/5/2025
+898,Philbert Osban,Wysokie Mazowieckie,Pinot Noir,Red,Robert Mondavi Winery,Card,40,39395,1575800,10/3/2016,3/29/2025
+899,Justina Cashell,El Zulia,Cabernet Sauvignon,Red,Moët & Chandon,Paypal,31,24603,762693,10/22/2019,3/4/2025
+900,Dyna Aujean,Barreiro,Cabernet Sauvignon,Dessert,Moët & Chandon,Card,46,11512,529552,2/20/2016,4/11/2025
+901,Harald Cutten,Qiryat Motzkin,Merlot,Dessert,Château Lafite Rothschild,Card,2,8439,16878,12/13/2017,8/14/2025
+902,Alanah Kikke,Simapu,Sauvignon Blanc,Sparkling,Catena Zapata,Cash,47,10509,493923,4/21/2020,6/9/2025
+903,Wallis Ogbourne,Santa Lucía Cotzumalguapa,Merlot,White,Moët & Chandon,Cash,8,8394,67152,3/3/2017,5/8/2025
+904,Kassia Rock,Sviadnov,Chardonnay,White,Cloudy Bay,Paypal,44,13170,579480,8/22/2016,4/29/2026
+905,Cross Kingh,Huayuan,Shiraz,Red,Cloudy Bay,Paypal,32,34915,1117280,5/13/2020,1/6/2025
+906,Petey Hitcham,Bantal,Champagne,Red,Domaine de la Romanée-Conti,Card,36,17999,647964,5/10/2019,1/18/2026
+907,Celene Meijer,Majingklak,Chardonnay,White,Moët & Chandon,Paypal,39,39369,1535391,11/8/2016,6/4/2025
+908,Trixi Crang,Moryń,Sauvignon Blanc,Sparkling,Antinori,Paypal,14,7623,106722,4/15/2017,10/2/2025
+909,Cassie Pettifor,Cikalong,Rosé,Rosé,Barefoot,Cash,24,47748,1145952,4/6/2018,3/24/2026
+910,Chrissie Domelaw,Patzicía,Champagne,Rosé,Château Lafite Rothschild,Cash,43,27139,1166977,10/22/2016,12/31/2025
+911,Corinna Cobby,Būrewāla,Riesling,Sparkling,Penfolds,GCash,37,10317,381729,8/8/2019,3/4/2025
+912,Kelsey Menghi,Sadov,Champagne,Sparkling,Barefoot,Cash,6,14669,88014,8/2/2016,1/21/2025
+913,Towny Chalfant,Tarragona,Moscato,Sparkling,Antinori,GCash,1,8751,8751,7/14/2019,1/30/2025
+914,Adelind Gatlin,Ikaalinen,Merlot,Sparkling,Antinori,Card,7,23141,161987,3/21/2018,4/25/2026
+915,Sib Phizakarley,Miaojie,Pinot Noir,Dessert,Antinori,Paypal,15,47432,711480,9/20/2017,1/11/2025
+916,Gifford Troy,San José de Barlovento,Chardonnay,Sparkling,Moët & Chandon,GCash,29,48101,1394929,11/11/2019,12/4/2025
+917,Pall Yurocjkin,Parrsboro,Riesling,Dessert,Robert Mondavi Winery,GCash,32,24244,775808,1/1/2017,4/12/2026
+918,Orelia Heiden,Shkodër,Riesling,White,Antinori,Card,29,47383,1374107,12/7/2018,2/22/2026
+919,Pru McAvin,Santiago,Shiraz,White,Barefoot,GCash,33,12630,416790,7/15/2018,12/2/2025
+920,Pembroke Lyal,Ol Kalou,Rosé,Rosé,Catena Zapata,Paypal,33,45644,1506252,2/9/2017,9/6/2025
+921,Anthia Benedicte,Staré Město,Shiraz,Red,Moët & Chandon,Cash,2,23950,47900,10/13/2019,6/28/2025
+922,Davy Slader,Sukamaju,Riesling,Dessert,Robert Mondavi Winery,Cash,35,28822,1008770,5/30/2018,1/27/2026
+923,Chet Balshaw,Plato,Pinot Noir,White,Veuve Clicquot,GCash,26,35919,933894,4/19/2016,7/7/2025
+924,Andros Duffett,Granja,Sauvignon Blanc,Dessert,Moët & Chandon,GCash,34,16491,560694,8/12/2015,1/4/2026
+925,Annabella Lavarack,Annotto Bay,Pinot Noir,Dessert,Château Lafite Rothschild,Cash,22,27181,597982,12/21/2015,4/26/2026
+926,Eziechiele Matveiko,Mbumi,Chardonnay,Red,Château Lafite Rothschild,Card,32,16491,527712,2/15/2016,7/17/2025
+927,Ilse Larrosa,Mölndal,Champagne,Sparkling,Domaine de la Romanée-Conti,Card,37,11761,435157,3/7/2019,4/21/2025
+928,Gertruda Myall,Krajanbaturno,Moscato,Rosé,Antinori,Cash,43,48792,2098056,9/30/2019,4/20/2025
+929,Millard Sterndale,Thị Trấn Quán Lào,Shiraz,Rosé,Cloudy Bay,Card,44,23054,1014376,3/27/2019,1/24/2026
+930,Masha Kensington,Yancheng,Riesling,Rosé,Robert Mondavi Winery,Paypal,45,48883,2199735,3/18/2017,9/14/2025
+931,Nita Armal,Palermo,Chardonnay,Rosé,Robert Mondavi Winery,Card,18,8179,147222,4/2/2019,7/23/2025
+932,Lilllie Simanek,Paris 08,Chardonnay,White,Catena Zapata,GCash,18,47508,855144,12/16/2017,11/15/2025
+933,Addia Comar,Viterbo,Moscato,Sparkling,Domaine de la Romanée-Conti,Paypal,8,15321,122568,10/14/2017,5/1/2026
+934,Austin Broschek,Kolyshley,Cabernet Sauvignon,Sparkling,Cloudy Bay,Paypal,35,18731,655585,3/10/2018,1/8/2025
+935,Torrance De Witt,Stoczek,Riesling,Rosé,Barefoot,Paypal,25,20067,501675,3/3/2016,3/16/2025
+936,Giulia Brierley,San Juan,Pinot Noir,Rosé,Barefoot,Paypal,43,17916,770388,5/27/2018,4/14/2025
+937,Edna Mc Caghan,Jīma,Chardonnay,Rosé,Domaine de la Romanée-Conti,Cash,23,40304,926992,3/19/2017,9/13/2025
+938,Meagan Bisgrove,Al Majāridah,Chardonnay,Rosé,Moët & Chandon,Paypal,21,11365,238665,2/5/2017,12/27/2025
+939,Latrina Labbe,Poshnje,Champagne,Red,Penfolds,GCash,34,43459,1477606,12/2/2017,8/23/2025
+940,Seana Swanwick,Heyu,Shiraz,Sparkling,Antinori,GCash,21,34798,730758,11/11/2015,4/19/2025
+941,Niels Gerckens,San Fernando,Moscato,Sparkling,Cloudy Bay,Card,1,10323,10323,2/22/2016,8/28/2025
+942,Gare Konert,Caen,Rosé,Red,Barefoot,GCash,25,29360,734000,3/18/2019,8/2/2025
+943,Lynde Treble,Buka,Champagne,Red,Cloudy Bay,Paypal,1,27999,27999,8/12/2016,3/6/2026
+944,Rubia Scafe,Karangpari,Riesling,Red,Cloudy Bay,Cash,39,17405,678795,4/27/2020,5/26/2025
+945,Jori Bellwood,Chongwen,Champagne,Red,Moët & Chandon,Cash,36,20876,751536,2/18/2017,7/24/2025
+946,Ware Hammor,Bayt ‘Awwā,Merlot,Red,Penfolds,Cash,16,44149,706384,2/10/2018,3/14/2025
+947,Ayn Paice,Fort Wayne,Champagne,Red,Robert Mondavi Winery,GCash,33,32563,1074579,3/28/2019,11/15/2025
+948,Meier Kliner,San Jose,Cabernet Sauvignon,Red,Château Lafite Rothschild,GCash,33,19563,645579,10/11/2015,10/6/2025
+949,Huey Keep,Parrsboro,Pinot Noir,White,Moët & Chandon,Card,21,21250,446250,2/28/2017,12/2/2025
+950,Carolynn Bayless,Pag-asa,Sauvignon Blanc,Dessert,Penfolds,GCash,34,21673,736882,9/2/2015,5/1/2026
+951,Sylvester Coffey,Stockholm,Pinot Noir,Sparkling,Veuve Clicquot,GCash,16,11555,184880,3/1/2018,3/15/2025
+952,Sharon Peakman,Viloco,Chardonnay,Rosé,Barefoot,Paypal,40,47932,1917280,2/10/2016,4/14/2025
+953,Hamil Tortice,Phan Rang-Tháp Chàm,Merlot,Sparkling,Barefoot,Cash,35,37230,1303050,12/27/2017,2/12/2026
+954,Yale Beincken,Mekarjaya,Chardonnay,White,Cloudy Bay,Cash,35,6552,229320,1/28/2019,2/22/2026
+955,Giacinta Vaissiere,Asprángeloi,Champagne,Rosé,Catena Zapata,GCash,11,48734,536074,7/6/2018,3/17/2025
+956,Carmel Dieton,Bangxi,Moscato,Red,Château Lafite Rothschild,Card,46,15815,727490,12/18/2016,1/27/2026
+957,Zorana Luton,Wufu,Shiraz,Red,Catena Zapata,Cash,34,11253,382602,3/11/2016,12/23/2025
+958,Maurice Pettinger,Trondheim,Pinot Noir,Sparkling,Domaine de la Romanée-Conti,Cash,48,15146,727008,1/18/2019,12/29/2025
+959,Ty Blanch,Aughrim,Champagne,Dessert,Robert Mondavi Winery,Cash,18,35344,636192,7/31/2018,4/24/2026
+960,Heywood Hamlett,Yucheng,Shiraz,Rosé,Château Lafite Rothschild,GCash,45,32597,1466865,10/22/2018,2/6/2025
+961,Judd Normaville,Ozëry,Shiraz,Red,Veuve Clicquot,Paypal,43,25160,1081880,4/22/2020,4/19/2025
+962,Erina Hapgood,Spanish Wells,Chardonnay,Rosé,Antinori,Cash,28,47748,1336944,9/11/2018,3/18/2025
+963,Joan Esposi,Marisol,Cabernet Sauvignon,Sparkling,Veuve Clicquot,Paypal,39,27289,1064271,6/1/2016,9/19/2025
+964,Flo Ennever,Ngorongoro,Champagne,Sparkling,Château Lafite Rothschild,GCash,32,12184,389888,9/20/2018,11/13/2025
+965,Ianthe Quantick,Jessore,Champagne,Red,Antinori,Paypal,49,30127,1476223,2/5/2018,2/17/2025
+966,Blaire Chevin,Shangyuan,Champagne,Rosé,Catena Zapata,Paypal,22,49462,1088164,1/9/2019,2/8/2026
+967,Kaleb Blackaller,Kayapa,Shiraz,Sparkling,Château Lafite Rothschild,GCash,18,13536,243648,4/18/2016,8/1/2025
+968,Hy Pescud,Bang Pakong,Merlot,Red,Veuve Clicquot,Paypal,48,42043,2018064,5/6/2017,3/27/2026
+969,Rene Vedstra,Ciawitali,Merlot,Dessert,Cloudy Bay,Paypal,27,19600,529200,8/2/2017,2/20/2026
+970,Lewes Haylock,Sukowiryo,Shiraz,Rosé,Cloudy Bay,Cash,33,42738,1410354,3/6/2018,2/4/2026
+971,Binky Bleue,Fangcun,Shiraz,Sparkling,Cloudy Bay,Card,8,37772,302176,9/1/2016,1/19/2026
+972,Gabriell Simcock,Blainville,Shiraz,Red,Château Lafite Rothschild,Card,49,38798,1901102,10/16/2016,10/21/2025
+973,Linn Moyer,Sīrīs,Rosé,White,Cloudy Bay,Paypal,48,6427,308496,10/28/2015,8/8/2025
+974,Shaun Hubbard,Mtambile,Rosé,White,Penfolds,Card,10,7059,70590,10/21/2016,4/21/2025
+975,Rudd Zavittieri,Pasłęk,Merlot,Sparkling,Penfolds,Paypal,42,46523,1953966,9/10/2015,1/23/2025
+976,Gaylene Farny,Sutton,Merlot,White,Château Lafite Rothschild,Card,29,8717,252793,2/24/2018,5/15/2025
+977,Creighton Berendsen,Gaopai,Riesling,Red,Penfolds,GCash,14,20329,284606,9/11/2017,2/18/2025
+978,Ian Heiden,Ubiaja,Moscato,Dessert,Château Lafite Rothschild,GCash,29,6782,196678,1/7/2016,10/14/2025
+979,Anett Yates,Cibolang,Shiraz,White,Catena Zapata,Paypal,1,34137,34137,5/7/2017,4/22/2026
+980,Daryn Muckart,Pochep,Champagne,Dessert,Moët & Chandon,Card,1,10882,10882,8/31/2016,10/20/2025
+981,Drugi Donohoe,Dimona,Rosé,Dessert,Penfolds,Card,33,41338,1364154,4/14/2016,9/7/2025
+982,Ciro Warriner,Brongkah,Sauvignon Blanc,Rosé,Robert Mondavi Winery,GCash,30,16428,492840,11/6/2017,8/28/2025
+983,Mirabella Jeavon,Esquipulas Palo Gordo,Shiraz,Dessert,Penfolds,Paypal,30,22886,686580,2/17/2018,7/18/2025
+984,Darla Corrie,Kolaka,Chardonnay,Red,Château Lafite Rothschild,Card,45,7698,346410,3/4/2018,8/11/2025
+985,Dario Bamber,San Antonio,Merlot,Sparkling,Catena Zapata,Cash,38,37621,1429598,12/4/2015,12/26/2025
+986,Ryan Goodall,Huaizhong,Riesling,Sparkling,Domaine de la Romanée-Conti,GCash,13,41765,542945,12/13/2018,3/26/2025
+987,Ferrell Bibb,Zagora,Moscato,Dessert,Catena Zapata,Card,14,24129,337806,6/28/2019,8/6/2025
+988,Jimmie McMorran,Dancheng,Riesling,Red,Veuve Clicquot,Cash,35,26300,920500,12/17/2019,1/28/2025
+989,Aguie Pablo,Concepción,Rosé,Dessert,Cloudy Bay,Card,40,27654,1106160,10/29/2016,12/11/2025
+990,Earl Glasser,Madoi,Shiraz,Dessert,Robert Mondavi Winery,Card,4,17213,68852,4/6/2016,8/8/2025
+991,Rudie Stainfield,Hengqu,Rosé,White,Moët & Chandon,Card,35,13917,487095,12/29/2015,12/21/2025
+992,Gayel Cleeve,Veselí nad Moravou,Champagne,Sparkling,Domaine de la Romanée-Conti,Cash,37,8746,323602,4/9/2018,1/16/2026
+993,Obidiah Erik,Allen,Rosé,Dessert,Antinori,Card,46,25108,1154968,3/11/2019,4/4/2025
+994,Gun Obal,Masalovka,Riesling,Dessert,Barefoot,Cash,40,45276,1811040,8/27/2015,4/10/2026
+995,Demetrius Trapp,Varberg,Pinot Noir,Sparkling,Barefoot,Cash,8,45973,367784,11/11/2016,2/3/2026
+996,Rosemaria Shalloe,Ban Kruat,Pinot Noir,Rosé,Penfolds,Card,46,33836,1556456,6/11/2016,3/24/2025
+997,Lorri Carass,Tiout,Cabernet Sauvignon,White,Penfolds,Cash,48,21643,1038864,1/4/2016,3/29/2025
+998,Tana Simmonds,Libas,Merlot,Dessert,Cloudy Bay,Card,4,7617,30468,4/2/2019,2/24/2026
+999,Leelah Goodricke,Taldan,Moscato,Red,Penfolds,Card,1,16384,16384,10/6/2019,1/11/2025
+1000,Rustin Perrinchief,Gourma Rharous,Shiraz,Sparkling,Château Lafite Rothschild,GCash,10,41350,413500,7/19/2019,5/5/2026
